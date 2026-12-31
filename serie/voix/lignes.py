@@ -1,0 +1,4 @@
+R={'n':'n1_3','e':'e2_4','v':'v3_3','i':'i1_5'}
+REF={'n1_3':"Dans mon village, il y a une règle. Si l'horloge sonne treize fois... ne regarde jamais ton ombre.",'e2_4':"Douze. Tu vois ? Il se passe rien.",'v3_3':"Regarde... à tes pieds.",'i1_5':"Élio ! Rentre ! Il est presque minuit !"}
+L=[('n1',"Dans mon village, il y a une règle. Si l'horloge sonne treize fois... ne regarde jamais ton ombre."),('n2',"Élio allumait les lanternes. Chaque soir. Et lui... il n'avait peur de rien."),('n3',"Dix... Onze... Douze."),('n4',"Et leurs ombres... se sont levées."),('n5',"Il a baissé les yeux. Et il n'y avait... rien."),
+('e1',"Encore une."),('e2',"Douze. Tu vois ? Il se passe rien."),('e3',"Iris ?... Iris !! IRIS !!"),('e4',"T'es qui, toi ?"),('e5',"Où est... mon ombre ?"),('v1',"Élio..."),('v2',"Tu es en retard."),('v3',"Regarde... à tes pieds.")]

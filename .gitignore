@@ -1,0 +1,7 @@
+reel/
+serie/voix/brut/
+serie/voix/clone/
+serie/voix/tout/
+serie/voix/*.log
+serie/**/__pycache__/
+*.exr

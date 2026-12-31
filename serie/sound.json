@@ -1,0 +1,1502 @@
+{
+"length": 79.583,
+"voices": [
+{
+"file": "voix/choix/n1.wav",
+"from": 0,
+"to": 2.3,
+"at": 0.02,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n1.wav",
+"from": 2.72,
+"to": 4.82,
+"at": 3.3,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n1.wav",
+"from": 5.6,
+"to": 7.45,
+"at": 6.3,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n2.wav",
+"from": 0.88,
+"to": 2.5,
+"at": 9.3,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n2.wav",
+"from": 3.03,
+"to": 3.92,
+"at": 11.92,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n2.wav",
+"from": 4.6,
+"to": 5.2,
+"at": 13.35,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n2.wav",
+"from": 5.95,
+"to": 7.12,
+"at": 14.35,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/i1b.wav",
+"from": 0,
+"to": 0.95,
+"at": 16.12,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix/i1b.wav",
+"from": 1.55,
+"to": 2.42,
+"at": 17.22,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix/i1b.wav",
+"from": 2.55,
+"to": 4.15,
+"at": 18.1,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix/e1.wav",
+"from": 0.04,
+"to": 0.8,
+"at": 20.25,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/n3.wav",
+"from": 0.2,
+"to": 0.95,
+"at": 22.55,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n3.wav",
+"from": 1.32,
+"to": 2.05,
+"at": 24.35,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n3.wav",
+"from": 2.31,
+"to": 2.88,
+"at": 26.12,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/e2.wav",
+"from": 0.2,
+"to": 0.85,
+"at": 27.3,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/e2.wav",
+"from": 1.17,
+"to": 1.72,
+"at": 28.15,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/e2.wav",
+"from": 2.02,
+"to": 3.2,
+"at": 28.85,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/e3.wav",
+"from": 0,
+"to": 0.66,
+"at": 40.1,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/e3.wav",
+"from": 1.2,
+"to": 1.86,
+"at": 41.35,
+"room": "hall",
+"gain": 1.15
+},
+{
+"file": "voix/choix/n4.wav",
+"from": 0.78,
+"to": 1.75,
+"at": 43.35,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n4.wav",
+"from": 2.32,
+"to": 3.25,
+"at": 44.8,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/v1.wav",
+"from": 0.08,
+"to": 1.0,
+"at": 52.85,
+"room": "hall",
+"gain": 1.75,
+"pitch": 0.8,
+"speed": 0.86
+},
+{
+"file": "voix/choix/v2.wav",
+"from": 0.08,
+"to": 1.05,
+"at": 57.95,
+"room": "hall",
+"gain": 1.75,
+"pitch": 0.8,
+"speed": 0.86
+},
+{
+"file": "voix/choix/e4.wav",
+"from": 0.2,
+"to": 1.02,
+"at": 61.0,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/v3.wav",
+"from": 0.12,
+"to": 1.25,
+"at": 63.05,
+"room": "hall",
+"gain": 1.75,
+"pitch": 0.8,
+"speed": 0.86
+},
+{
+"file": "voix/choix/v3.wav",
+"from": 1.58,
+"to": 2.65,
+"at": 64.75,
+"room": "hall",
+"gain": 1.75,
+"pitch": 0.8,
+"speed": 0.86
+},
+{
+"file": "voix/choix/n5.wav",
+"from": 0.92,
+"to": 2.08,
+"at": 66.85,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n5.wav",
+"from": 2.7,
+"to": 3.66,
+"at": 68.45,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/n5.wav",
+"from": 4.48,
+"to": 5.05,
+"at": 70.15,
+"room": "small",
+"gain": 1.12
+},
+{
+"file": "voix/choix/e5.wav",
+"from": 0.2,
+"to": 0.72,
+"at": 72.3,
+"room": "small",
+"gain": 0.95
+},
+{
+"file": "voix/choix/e5.wav",
+"from": 1.0,
+"to": 1.66,
+"at": 73.35,
+"room": "small",
+"gain": 0.95
+}
+],
+"fx": [
+{
+"do": "wind",
+"at": 0,
+"gain": 0.1,
+"len": 9.5
+},
+{
+"do": "wind",
+"at": 8.5,
+"gain": 0.08,
+"len": 8
+},
+{
+"do": "wind",
+"at": 15.5,
+"gain": 0.09,
+"len": 7
+},
+{
+"do": "wind",
+"at": 21.5,
+"gain": 0.12,
+"len": 9.2
+},
+{
+"do": "step",
+"at": 0.588,
+"gain": 0.2,
+"pan": 0.12
+},
+{
+"do": "cloth",
+"at": 0.688,
+"gain": 0.05
+},
+{
+"do": "step",
+"at": 1.54,
+"gain": 0.2,
+"pan": -0.12
+},
+{
+"do": "cloth",
+"at": 1.64,
+"gain": 0.05
+},
+{
+"do": "step",
+"at": 2.492,
+"gain": 0.2,
+"pan": 0.12
+},
+{
+"do": "cloth",
+"at": 2.592,
+"gain": 0.05
+},
+{
+"do": "step",
+"at": 3.444,
+"gain": 0.2,
+"pan": -0.12
+},
+{
+"do": "cloth",
+"at": 3.544,
+"gain": 0.05
+},
+{
+"file": "son/tac.wav",
+"at": 3.45,
+"gain": 0.1
+},
+{
+"file": "son/tic.wav",
+"at": 3.95,
+"gain": 0.1
+},
+{
+"file": "son/tac.wav",
+"at": 4.45,
+"gain": 0.1
+},
+{
+"file": "son/tic.wav",
+"at": 4.95,
+"gain": 0.1
+},
+{
+"file": "son/tac.wav",
+"at": 5.45,
+"gain": 0.1
+},
+{
+"file": "son/tic.wav",
+"at": 5.95,
+"gain": 0.1
+},
+{
+"file": "son/tac.wav",
+"at": 6.45,
+"gain": 0.05
+},
+{
+"file": "son/tic.wav",
+"at": 6.95,
+"gain": 0.05
+},
+{
+"file": "son/tac.wav",
+"at": 7.45,
+"gain": 0.05
+},
+{
+"file": "son/tic.wav",
+"at": 7.95,
+"gain": 0.05
+},
+{
+"file": "son/tac.wav",
+"at": 8.45,
+"gain": 0.05
+},
+{
+"file": "son/tic.wav",
+"at": 8.95,
+"gain": 0.05
+},
+{
+"file": "son/tac.wav",
+"at": 9.45,
+"gain": 0.05
+},
+{
+"file": "son/tic_geant.wav",
+"at": 4.45,
+"gain": 0.45
+},
+{
+"file": "son/tic_geant.wav",
+"at": 5.5,
+"gain": 0.55
+},
+{
+"do": "step",
+"at": 7.547,
+"gain": 0.22
+},
+{
+"do": "step",
+"at": 8.803,
+"gain": 0.22
+},
+{
+"do": "step",
+"at": 10.06,
+"gain": 0.22
+},
+{
+"file": "son/murmures.wav",
+"at": 6.9,
+"gain": 0.3,
+"len": 2.4
+},
+{
+"do": "boom",
+"at": 7.72,
+"gain": 0.55
+},
+{
+"do": "ring",
+"at": 7.72,
+"gain": 0.1,
+"len": 1.6,
+"freq": 180
+},
+{
+"do": "whoosh",
+"at": 7.45,
+"gain": 0.22,
+"len": 0.4
+},
+{
+"do": "cloth",
+"at": 9.9,
+"gain": 0.1
+},
+{
+"do": "step",
+"at": 9.3,
+"gain": 0.12
+},
+{
+"do": "fire",
+"at": 11.55,
+"gain": 0.45,
+"len": 2.6
+},
+{
+"do": "pop",
+"at": 11.55,
+"gain": 0.3
+},
+{
+"do": "sparkle",
+"at": 11.58,
+"gain": 0.14,
+"len": 0.8
+},
+{
+"do": "whoosh",
+"at": 11.45,
+"gain": 0.25,
+"len": 0.5
+},
+{
+"do": "pop",
+"at": 12.5,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 12.5,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 12.5,
+"gain": 0.16,
+"len": 1.5,
+"freq": 293.7,
+"echo": 0.4,
+"pan": 0.35
+},
+{
+"do": "pop",
+"at": 12.86,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 12.86,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 12.86,
+"gain": 0.16,
+"len": 1.5,
+"freq": 349.2701296762992,
+"echo": 0.4,
+"pan": -0.35
+},
+{
+"do": "pop",
+"at": 13.22,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 13.22,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 13.22,
+"gain": 0.16,
+"len": 1.5,
+"freq": 392.0424651697391,
+"echo": 0.4,
+"pan": 0.35
+},
+{
+"do": "pop",
+"at": 13.58,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 13.58,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 13.58,
+"gain": 0.16,
+"len": 1.5,
+"freq": 440.05278847868135,
+"echo": 0.4,
+"pan": -0.35
+},
+{
+"do": "pop",
+"at": 13.94,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 13.94,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 13.94,
+"gain": 0.16,
+"len": 1.5,
+"freq": 523.3139070356352,
+"echo": 0.4,
+"pan": 0.35
+},
+{
+"do": "pop",
+"at": 14.3,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 14.3,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 14.3,
+"gain": 0.16,
+"len": 1.5,
+"freq": 587.4,
+"echo": 0.4,
+"pan": -0.35
+},
+{
+"do": "pop",
+"at": 14.66,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 14.66,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 14.66,
+"gain": 0.16,
+"len": 1.5,
+"freq": 698.5402593525984,
+"echo": 0.4,
+"pan": 0.35
+},
+{
+"do": "pop",
+"at": 15.02,
+"gain": 0.26
+},
+{
+"do": "fire",
+"at": 15.02,
+"gain": 0.28,
+"len": 0.8
+},
+{
+"do": "ring",
+"at": 15.02,
+"gain": 0.16,
+"len": 1.5,
+"freq": 784.0849303394782,
+"echo": 0.4,
+"pan": -0.35
+},
+{
+"do": "cloth",
+"at": 16.0,
+"gain": 0.18
+},
+{
+"do": "step",
+"at": 16.02,
+"gain": 0.25
+},
+{
+"do": "whoosh",
+"at": 19.6,
+"gain": 0.14,
+"len": 0.5
+},
+{
+"do": "cloth",
+"at": 19.7,
+"gain": 0.1
+},
+{
+"file": "son/dong.wav",
+"at": 22.05,
+"gain": 0.95
+},
+{
+"do": "boom",
+"at": 22.05,
+"gain": 0.3,
+"len": 1.4
+},
+{
+"file": "son/dong.wav",
+"at": 23.85,
+"gain": 0.95
+},
+{
+"do": "boom",
+"at": 23.85,
+"gain": 0.3,
+"len": 1.4
+},
+{
+"file": "son/dong.wav",
+"at": 25.65,
+"gain": 0.95
+},
+{
+"do": "boom",
+"at": 25.65,
+"gain": 0.3,
+"len": 1.4
+},
+{
+"do": "pop",
+"at": 23.89,
+"gain": 0.13,
+"pan": 0.3
+},
+{
+"do": "pop",
+"at": 24.05,
+"gain": 0.13,
+"pan": -0.3
+},
+{
+"do": "pop",
+"at": 24.21,
+"gain": 0.13,
+"pan": 0.3
+},
+{
+"do": "pop",
+"at": 24.37,
+"gain": 0.13,
+"pan": -0.3
+},
+{
+"do": "pop",
+"at": 24.53,
+"gain": 0.13,
+"pan": 0.3
+},
+{
+"do": "pop",
+"at": 24.69,
+"gain": 0.13,
+"pan": -0.3
+},
+{
+"do": "pop",
+"at": 24.85,
+"gain": 0.13,
+"pan": 0.3
+},
+{
+"do": "pop",
+"at": 25.01,
+"gain": 0.13,
+"pan": -0.3
+},
+{
+"do": "birds",
+"at": 25.8,
+"gain": 0.05,
+"len": 1.0
+},
+{
+"do": "cloth",
+"at": 28.2,
+"gain": 0.1
+},
+{
+"file": "son/tic.wav",
+"at": 30.3,
+"gain": 0.35
+},
+{
+"file": "son/tac.wav",
+"at": 30.62,
+"gain": 0.3
+},
+{
+"file": "son/aspire.wav",
+"at": 30.28,
+"gain": 0.75
+},
+{
+"do": "riser",
+"at": 30.3,
+"gain": 0.2,
+"len": 1.08
+},
+{
+"file": "son/dong13.wav",
+"at": 31.4,
+"gain": 1.15
+},
+{
+"do": "boom",
+"at": 31.4,
+"gain": 1.0,
+"len": 2.6
+},
+{
+"do": "hit",
+"at": 31.4,
+"gain": 0.9
+},
+{
+"do": "crash",
+"at": 31.42,
+"gain": 0.35,
+"len": 2.0
+},
+{
+"do": "whoosh",
+"at": 31.5,
+"gain": 0.55,
+"len": 1.1
+},
+{
+"do": "glass",
+"at": 31.43,
+"gain": 0.22
+},
+{
+"do": "boom",
+"at": 32.38,
+"gain": 0.8,
+"len": 2
+},
+{
+"do": "crash",
+"at": 32.38,
+"gain": 0.45,
+"len": 1.6
+},
+{
+"do": "freeze",
+"at": 32.42,
+"gain": 0.6,
+"len": 1.9
+},
+{
+"do": "cloth",
+"at": 32.4,
+"gain": 0.35
+},
+{
+"do": "crack",
+"at": 33.0,
+"gain": 0.35,
+"pan": 0.4
+},
+{
+"do": "crack",
+"at": 33.5,
+"gain": 0.28,
+"pan": -0.4
+},
+{
+"do": "freeze",
+"at": 33.6,
+"gain": 0.2,
+"len": 1.0
+},
+{
+"file": "son/choeur.wav",
+"at": 33.6,
+"gain": 0.26,
+"len": 9.5
+},
+{
+"do": "sparkle",
+"at": 34.8,
+"gain": 0.05,
+"len": 1.6
+},
+{
+"do": "ring",
+"at": 37.0,
+"gain": 0.05,
+"len": 2,
+"freq": 1320,
+"echo": 0.8
+},
+{
+"do": "step",
+"at": 37.2,
+"gain": 0.14
+},
+{
+"do": "glass",
+"at": 37.95,
+"gain": 0.1,
+"echo": 0.6
+},
+{
+"do": "sparkle",
+"at": 37.98,
+"gain": 0.16,
+"len": 1.0
+},
+{
+"do": "ring",
+"at": 37.95,
+"gain": 0.1,
+"len": 2.2,
+"freq": 1760,
+"echo": 0.8
+},
+{
+"do": "heart",
+"at": 38.5,
+"gain": 0.35,
+"dry": true
+},
+{
+"do": "heart",
+"at": 39.2,
+"gain": 0.35,
+"dry": true
+},
+{
+"do": "step",
+"at": 39.7,
+"gain": 0.25
+},
+{
+"do": "step",
+"at": 40.0,
+"gain": 0.25
+},
+{
+"do": "cloth",
+"at": 40.2,
+"gain": 0.2
+},
+{
+"file": "son/murmures.wav",
+"at": 42.9,
+"gain": 0.42
+},
+{
+"do": "rumble",
+"at": 43.6,
+"gain": 0.35,
+"len": 2.4
+},
+{
+"do": "whoosh",
+"at": 43.9,
+"gain": 0.25,
+"len": 1.6
+},
+{
+"do": "hit",
+"at": 45.25,
+"gain": 0.35
+},
+{
+"do": "ring",
+"at": 45.22,
+"gain": 0.16,
+"len": 2.0,
+"freq": 140
+},
+{
+"do": "boom",
+"at": 45.22,
+"gain": 0.5
+},
+{
+"do": "boom",
+"at": 46.7,
+"gain": 0.16,
+"len": 0.7,
+"pan": 0.4
+},
+{
+"do": "step",
+"at": 46.7,
+"gain": 0.12,
+"pan": 0.4
+},
+{
+"do": "boom",
+"at": 47.04,
+"gain": 0.185,
+"len": 0.7,
+"pan": -0.4
+},
+{
+"do": "step",
+"at": 47.04,
+"gain": 0.132,
+"pan": -0.4
+},
+{
+"do": "boom",
+"at": 47.38,
+"gain": 0.21000000000000002,
+"len": 0.7,
+"pan": 0.4
+},
+{
+"do": "step",
+"at": 47.38,
+"gain": 0.144,
+"pan": 0.4
+},
+{
+"do": "boom",
+"at": 47.72,
+"gain": 0.23500000000000001,
+"len": 0.7,
+"pan": -0.4
+},
+{
+"do": "step",
+"at": 47.72,
+"gain": 0.156,
+"pan": -0.4
+},
+{
+"do": "boom",
+"at": 48.06,
+"gain": 0.26,
+"len": 0.7,
+"pan": 0.4
+},
+{
+"do": "step",
+"at": 48.06,
+"gain": 0.16799999999999998,
+"pan": 0.4
+},
+{
+"do": "boom",
+"at": 48.4,
+"gain": 0.28500000000000003,
+"len": 0.7,
+"pan": -0.4
+},
+{
+"do": "step",
+"at": 48.4,
+"gain": 0.18,
+"pan": -0.4
+},
+{
+"do": "boom",
+"at": 48.74,
+"gain": 0.31000000000000005,
+"len": 0.7,
+"pan": 0.4
+},
+{
+"do": "step",
+"at": 48.74,
+"gain": 0.192,
+"pan": 0.4
+},
+{
+"do": "boom",
+"at": 49.08,
+"gain": 0.335,
+"len": 0.7,
+"pan": -0.4
+},
+{
+"do": "step",
+"at": 49.08,
+"gain": 0.20400000000000001,
+"pan": -0.4
+},
+{
+"do": "boom",
+"at": 49.42,
+"gain": 0.36,
+"len": 0.7,
+"pan": 0.4
+},
+{
+"do": "step",
+"at": 49.42,
+"gain": 0.216,
+"pan": 0.4
+},
+{
+"file": "son/murmures.wav",
+"at": 46.4,
+"gain": 0.35
+},
+{
+"do": "rumble",
+"at": 47.6,
+"gain": 0.35,
+"len": 3.0
+},
+{
+"do": "rumble",
+"at": 49.7,
+"gain": 0.75,
+"len": 3.8
+},
+{
+"do": "rumble",
+"at": 50.6,
+"gain": 0.5,
+"len": 3.0
+},
+{
+"do": "boom",
+"at": 49.65,
+"gain": 0.7,
+"len": 2.4
+},
+{
+"do": "crack",
+"at": 50.4,
+"gain": 0.3
+},
+{
+"do": "crack",
+"at": 51.2,
+"gain": 0.35,
+"pan": -0.4
+},
+{
+"do": "whoosh",
+"at": 50.2,
+"gain": 0.35,
+"len": 2.6
+},
+{
+"do": "crash",
+"at": 51.0,
+"gain": 0.16,
+"len": 2.2
+},
+{
+"do": "pop",
+"at": 50.0,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 50.22,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 50.44,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 50.66,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 50.88,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 51.1,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 51.32,
+"gain": 0.14
+},
+{
+"do": "pop",
+"at": 51.54,
+"gain": 0.14
+},
+{
+"file": "son/tic_geant.wav",
+"at": 52.18,
+"gain": 0.9
+},
+{
+"do": "boom",
+"at": 52.35,
+"gain": 0.8,
+"len": 2.2
+},
+{
+"do": "ring",
+"at": 52.35,
+"gain": 0.22,
+"len": 2.6,
+"freq": 98
+},
+{
+"do": "whoosh",
+"at": 52.1,
+"gain": 0.35,
+"len": 0.6
+},
+{
+"do": "whoosh",
+"at": 54.55,
+"gain": 0.6,
+"len": 0.6
+},
+{
+"do": "inhale",
+"at": 54.6,
+"gain": 0.25,
+"len": 0.4
+},
+{
+"do": "boom",
+"at": 55.05,
+"gain": 1.1,
+"len": 3.0
+},
+{
+"do": "hit",
+"at": 55.05,
+"gain": 1.0
+},
+{
+"do": "crash",
+"at": 55.05,
+"gain": 0.75,
+"len": 2.8
+},
+{
+"do": "crack",
+"at": 55.07,
+"gain": 0.6,
+"pan": -0.3
+},
+{
+"do": "crack",
+"at": 55.2,
+"gain": 0.5,
+"pan": 0.4
+},
+{
+"do": "glass",
+"at": 55.12,
+"gain": 0.4,
+"echo": 0.3
+},
+{
+"do": "rumble",
+"at": 55.1,
+"gain": 0.8,
+"len": 2.6
+},
+{
+"do": "cloth",
+"at": 55.1,
+"gain": 0.45
+},
+{
+"do": "glass",
+"at": 55.5,
+"gain": 0.2,
+"pan": 0.5
+},
+{
+"do": "wind",
+"at": 55.1,
+"gain": 0.3,
+"len": 3.5
+},
+{
+"file": "son/souffle.wav",
+"at": 57.15,
+"gain": 0.35
+},
+{
+"do": "wind",
+"at": 57.5,
+"gain": 0.22,
+"len": 6
+},
+{
+"do": "cloth",
+"at": 60.5,
+"gain": 0.3
+},
+{
+"do": "ring",
+"at": 60.6,
+"gain": 0.05,
+"len": 0.6,
+"freq": 900
+},
+{
+"do": "cloth",
+"at": 61.4,
+"gain": 0.18
+},
+{
+"file": "son/souffle.wav",
+"at": 65.4,
+"gain": 0.35
+},
+{
+"do": "rumble",
+"at": 62.8,
+"gain": 0.14,
+"len": 3.4
+},
+{
+"file": "son/tic_geant.wav",
+"at": 63.75,
+"gain": 0.45
+},
+{
+"file": "son/tac.wav",
+"at": 64.72,
+"gain": 0.3
+},
+{
+"file": "son/tic.wav",
+"at": 64.82,
+"gain": 0.3
+},
+{
+"file": "son/tac.wav",
+"at": 64.92,
+"gain": 0.3
+},
+{
+"file": "son/tic.wav",
+"at": 65.02,
+"gain": 0.3
+},
+{
+"file": "son/tac.wav",
+"at": 65.12,
+"gain": 0.3
+},
+{
+"file": "son/tic.wav",
+"at": 65.22,
+"gain": 0.3
+},
+{
+"file": "son/tac.wav",
+"at": 65.32,
+"gain": 0.3
+},
+{
+"file": "son/tic_geant.wav",
+"at": 65.52,
+"gain": 0.95
+},
+{
+"do": "boom",
+"at": 65.52,
+"gain": 0.45
+},
+{
+"do": "wind",
+"at": 66.4,
+"gain": 0.1,
+"len": 8.4
+},
+{
+"do": "step",
+"at": 66.7,
+"gain": 0.12
+},
+{
+"do": "heart",
+"at": 67.9,
+"gain": 0.45,
+"dry": true
+},
+{
+"do": "heart",
+"at": 68.75,
+"gain": 0.45,
+"dry": true
+},
+{
+"do": "heart",
+"at": 69.6,
+"gain": 0.45,
+"dry": true
+},
+{
+"do": "boom",
+"at": 70.18,
+"gain": 0.7,
+"len": 2.2
+},
+{
+"file": "son/choeur.wav",
+"at": 66.6,
+"gain": 0.16,
+"len": 8.2
+},
+{
+"do": "heart",
+"at": 71.5,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 72.2,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 72.85,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 73.45,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 74.0,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 74.45,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "heart",
+"at": 74.8,
+"gain": 0.5,
+"dry": true
+},
+{
+"do": "inhale",
+"at": 71.9,
+"gain": 0.18,
+"len": 0.35
+},
+{
+"do": "riser",
+"at": 73.7,
+"gain": 0.32,
+"len": 1.3
+},
+{
+"do": "boom",
+"at": 75.0,
+"gain": 1.0,
+"len": 2.8
+},
+{
+"do": "hit",
+"at": 75.0,
+"gain": 0.7
+},
+{
+"file": "son/dong13.wav",
+"at": 75.0,
+"gain": 0.6,
+"len": 4.5
+},
+{
+"file": "son/tic_geant.wav",
+"at": 76.6,
+"gain": 0.5
+},
+{
+"file": "son/tic_geant.wav",
+"at": 77.6,
+"gain": 0.5
+},
+{
+"file": "son/tic_geant.wav",
+"at": 78.6,
+"gain": 0.5
+},
+{
+"do": "sparkle",
+"at": 75.6,
+"gain": 0.1,
+"len": 1.2
+},
+{
+"do": "whoosh",
+"at": 79.05,
+"gain": 0.25,
+"len": 0.5
+}
+],
+"slow": [
+[
+30.35,
+31.38
+],
+[
+54.5,
+55.03
+]
+],
+"duck": 2.4,
+"music": {
+"gain": 0.85,
+"hits": [
+31.4,
+55.05,
+75.0
+]
+}
+}
