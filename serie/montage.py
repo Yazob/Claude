@@ -28,6 +28,9 @@ say('n5',.92,2.08,66.85,('Il a baissé les yeux.','d')); say('n5',2.7,3.66,68.45
 say('e5',.2,.72,72.30,('Où est…','e')); say('e5',1.0,1.66,73.35,('MON OMBRE ?','c'))
 T.sort()
 for a,b in zip(T,T[1:]): a[1]=min(a[1],b[0])
+for a in T:  # un mot ne deborde pas sur le plan suivant
+    for c in(9.1,16,19.55,21.75,23.55,25.35,27,30.2,42.7,46.6,60.45,62.75,66.4,71.4,75):
+        if c-.02<a[1]<c+.32 and a[0]<c-.3: a[1]=c
 json.dump(V,open(D+'/voix/voix.json','w')); json.dump(T,open(D+'/film/soustitres.json','w'),ensure_ascii=False)
 F=[]; fx=lambda do,at,g,**o:F.append(dict(do=do,at=round(at,3),gain=g,**o)); son=lambda f,at,g,**o:F.append(dict(file=f'son/{f}.wav',at=round(at,3),gain=g,**o))
 for a,l,g in((0,9.5,.10),(8.5,8,.08),(15.5,7,.09),(21.5,9.2,.12)): fx('wind',a,g,len=l)

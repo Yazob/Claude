@@ -35,6 +35,13 @@ class Film:
         w.s.view_settings.view_transform='Raw'; w.s.render.image_settings.file_format='OPEN_EXR'; w.s.render.image_settings.color_depth='16'; w.s.render.image_settings.exr_codec='ZIP'
         w.s.render.fps=24; w.s.render.motion_blur_shutter=.5
     def V_m(F): return F.V.mat
+    def solmat(F,on):
+        """vraie ombre au sol : assombrit les paves au lieu de les cacher"""
+        if on==getattr(F,'_sol',False): return
+        F._sol=on
+        if not hasattr(F,'sm'): s=new('ombre_sol'); g=s.n('NewGeometry',out=0); n=s.noise(g,.9,3); s.out(s.n('BsdfTransparent',i_0=s.mix(s.lin(n,.3,.7),(.20,.23,.40),(.34,.38,.58))),False); F.sm=s.m
+        for o in F.O[0].objs:
+            if o.type=='MESH' and o not in F.O[0].ey: o.data=o.data if o.data.users==1 else o.data.copy(); o.data.materials[0]=F.sm if on else F.om
     def ray(F,P,k,z=0):
         """rayons de lumiere depuis le point P du monde, force k"""
         c=F.w.co; q=V(P)-V(c.location); q.rotate(c.rotation_quaternion.inverted()); h=math.tan(F.w.cam.angle_y/2)
@@ -48,7 +55,7 @@ class Film:
             for a in c.arm: a.set(a.cur)
     def base(F,mood='nuit',b=None,x=0,elio=0,iris=0,guard=0,lamps=1,cold=0,win=1,t=0,h=11.9,dk=1.9,dcol=(1,.86,.62)):
         w=F.w; w.mood(mood,b,x); [F.vis(c,v,sh) for c,v,sh in((F.E,elio,elio==2),(F.I,iris,iris!=2),(F.G,guard,guard!=2),(F.og,0,0),(F.V,0,0))]; [F.vis(o,0) for o in F.O]
-        NEIGE['k'].default_value=0; w.sun.angle=.05; F.omk.default_value=.8; F.wave.hide_render=True; [setattr(o,'hide_render',True) for o in F.rg+F.eg+list(F.hand.children)+[w.fl.o,w.fl2.o,w.sp.o,w.sp2.o,w.du.o]]; w.keylight((0,0,0),(0,0,1),0)
+        NEIGE['k'].default_value=0; w.sun.angle=.05; F.solmat(False); F.omk.default_value=.8; F.wave.hide_render=True; [setattr(o,'hide_render',True) for o in F.rg+F.eg+list(F.hand.children)+[w.fl.o,w.fl2.o,w.sp.o,w.sp2.o,w.du.o]]; w.keylight((0,0,0),(0,0,1),0)
         for i,l in enumerate(w.lamps): l.set(t,lamps(i) if callable(lamps) else lamps,cold)
         for i,ho in enumerate(w.houses): ho.lit(win(i) if callable(win) else win)
         w.tower.dial.time(h); w.tower.dial.light(dk,dcol); w.tower.L.data.energy=9e4*(1-.8*cold); w.tower.L.data.color=tuple(mixf(a,c,cold) for a,c in zip((1,.5,.18),(.3,.7,1))); w.tower.bell.rotation_quaternion=XYZ(0,0,0)
@@ -74,9 +81,9 @@ def s2(F,w,t,s,q):
 def s3(F,w,t,s,q):
     F.base(guard=1,t=t,lamps=lambda i:1); w.sundir((-.05,.62,1.2)); w.sun.energy=2.2; G=F.G; ph=.4+s*2.5; G.walk(ph,1,t); z=26-G.walkZ(ph)*.8; G.root.location=(2.5,0,z); G.root.rotation_quaternion=XYZ(0,pi,0)
     for i in(0,1): G.arm[i].ik((3.4,.6,.6+(1.5 if i else -1.5)*sin(ph)),pole=(1,.1,-.8),f=(-.05,-1,.2),p=(-1,0,.15),h='relax')
-    G.expr(eye=.5,look=(.2,0)); k=ss(1.25,1.38,s)*bl(s,1.95); O=F.O[0]; F.vis(O); O.walk(ph,1,t); O.root.scale=(1.05,1.75,.012); O.root.location=(2.5,.62,z-1.2); O.root.rotation_quaternion=XYZ(-pi/2,0,0)@XYZ(0,0,0)
+    G.expr(eye=.5,look=(.2,0)); k=ss(1.25,1.38,s)*bl(s,1.95); O=F.O[0]; F.vis(O); O.walk(ph,1,t); O.root.scale=(1.0,1.75,.012); O.root.location=(2.5,.62,z-1.2); O.root.rotation_quaternion=XYZ(-pi/2,0,0)@XYZ(0,0,0)
     for i in(0,1): O.arm[i].ik((3.4,.3,.6),pole=(1,.1,-.8),f=(-.05,-1,.2),p=(-1,0,.15),h='relax')
-    F.omk.default_value=.05
+    F.solmat(True)
     for m in O.ey: m.hide_render=k<.05; m.scale=(1.35,1.0*max(.05,k),1)
     w.fl.snow(t,(0,14,10),(50,30,60),sz=.08); w.camAt((2.5,0,z-13),(.50,mixf(.56,.60,q)),mixf(50,40,q),mixf(.10,-.06,q),-.62,44,.10,fd=mixf(46,36,q)); F.kick(t,.12*exp(-(s-1.25)*6) if s>1.25 else 0)
 # 4 ---- il allume une lanterne
@@ -154,7 +161,7 @@ def s12(F,w,t,s,q):
     P=w.fl.snow(FZ,(0,14,-6),(46,32,56),sz=.12); w.fl2.snow(FZ,(2,11,-6),(20,16,26),sz=.085); w.keylight((-10,20,-16),(1,10,4),16,(.55,.85,1),8)
     e=io(q); w.camAt((mixf(6.5,1.2,e),mixf(12.5,12.0,e),mixf(-8,4,e)),(mixf(.60,.50,e),mixf(.40,.45,e)),mixf(20,17,e),mixf(-.10,.30,e),mixf(-.02,.02,e),40,.16,fd=mixf(20,16.6,e))
     if s>2.35:
-        a=(s-2.35)/2.75; bpy.context.view_layer.update(); h=(Y2Z.inverted()@E.arm[1].wr.matrix_world)@V(0,-2.35,.25); hit=s-3.45; v=1 if hit<0 else 0; w.fl2.put(np.array([[h.x,h.y+.35,h.z]],'f4').repeat(w.fl2.n,0),np.where(np.arange(w.fl2.n)==0,.20*v,0)); w.du.burst(hit,(h.x,h.y+.35,h.z),(0,.4,0),(3.2,3.2,3.2),(0,-.35,0),2.2,.045,3.2,.1); w.camAt((mixf(h.x,1.0,.45),mixf(h.y,12,.5),4),(.5,mixf(.52,.50,a)),mixf(15.5,11.5,eo(a)),mixf(.42,.20,a),.02,38,.11,fd=mixf(14.5,10.5,eo(a)))
+        a=(s-2.35)/2.75; bpy.context.view_layer.update(); h=(Y2Z.inverted()@E.arm[1].wr.matrix_world)@V(0,-2.35,.25); hit=s-3.45; v=1 if hit<0 else 0; w.fl2.put(np.array([[h.x,h.y+.28,h.z]],'f4').repeat(w.fl2.n,0),np.where(np.arange(w.fl2.n)==0,.10*v,0)); w.du.burst(hit,(h.x,h.y+.35,h.z),(0,.4,0),(3.2,3.2,3.2),(0,-.35,0),2.2,.045,3.2,.1); w.camAt((mixf(h.x,1.0,.45),mixf(h.y,12,.5),4),(.5,mixf(.52,.50,a)),mixf(15.5,11.5,eo(a)),mixf(.42,.20,a),.02,38,.11,fd=mixf(14.5,10.5,eo(a)))
 # 13 ---- « Iris ? »
 @shot(39.6,42.7)
 def s13(F,w,t,s,q):

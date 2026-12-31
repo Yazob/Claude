@@ -29,10 +29,10 @@ def grade(f,t,cap=True):
         for i in range(n):
             q=1+zm*i/n; f=lambda z:np.float32([[z,0,W*.5*(1-z)],[0,z,H*.45*(1-z)]]); S=S+(cv2.warpAffine(c,f(q),(W,H),borderMode=cv2.BORDER_REPLICATE) if 1 else 0)
         S/=n; z=zm*.10; c=np.stack([cv2.warpAffine(S[...,0],f(1+z),(W,H),borderMode=cv2.BORDER_REPLICATE),S[...,1],cv2.warpAffine(S[...,2],f(1-z*.5),(W,H),borderMode=cv2.BORDER_REPLICATE)],2)
-    fl=max(0,g['flash']); c=c*(.42+.58*VG)*(1+3*fl)+1.5*fl**1.7*np.array([.9,1.0,1.15],'f4'); x=agx(c)
+    fl=max(0,g['flash']); c=c*(.42+.58*VG)*(1+3*fl)+2.8*fl**1.7*np.array([.9,1.0,1.15],'f4'); x=agx(c)
     L=x@np.array([.2126,.7152,.0722],'f4'); L=L[...,None]; x=L+(x-L)*1.26; x=np.clip(x,0,1); x=x*.62+.38*(x*x*(3-2*x)); x=x+np.array([.0,.004,.012],'f4')*(1-L)
     bl=cv2.GaussianBlur(x,(0,0),1.5); x=x+(x-bl)*.55
-    k=round(t*24)-round(H2*24)
+    k=round(t*24)-math.ceil(H2*24)
     if -3<=k<0:  # images a l'encre, juste avant le grand coup
         q=k+3; m=smooth(cv2.GaussianBlur(L[...,0],(0,0),2),.30-.06*q,.38-.06*q); m=1-m if q%2 else m; a=np.arctan2(yy-H*.46,xx-W*.5); r=np.hypot(yy-H*.46,xx-W*.5); ray=(np.sin(a*61+q*9)+np.sin(a*37+q*5)>1.15-(r/1500))&(r>420); m=np.where(ray,1-m,m); x=m[...,None]*np.array([.96,.98,1],'f4')+.01
     r=np.random.RandomState(int(t*24)%97); n=cv2.GaussianBlur(r.randn(H//2,W//2).astype('f4'),(0,0),.8); x=x+cv2.resize(n,(W,H))[...,None]*.020*(1-.5*L)

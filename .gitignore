@@ -5,3 +5,4 @@ serie/voix/tout/
 serie/voix/*.log
 serie/**/__pycache__/
 *.exr
+serie/episodes/
