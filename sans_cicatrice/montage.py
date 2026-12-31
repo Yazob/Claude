@@ -26,7 +26,7 @@ say('e3_2',0,.34,71.70,('Non…','e')); say('e3_2',.90,1.40,72.25,('pas elle.','
 say('l3_1',.04,.88,75.92,('Elias…','e')); say('l3_1',1.82,3.18,76.95,('Ferme les yeux,','e',.58),('mon cœur.','e'))
 say('d3_2',0,.44,95.25,("C'est…",'e')); say('d3_2',.98,2.10,95.95,("C'est quoi, ce truc ?!",'c'))
 A4=json.load(open(D+'/voix/a4.json')) if os.path.exists(D+'/voix/a4.json') else [[1.0,2.1],[2.75,4.5],[5.38,6.3],[6.88,8.1]]
-say('a4',*A4[0],101.35,('Les médecins ont dit :','d')); say('a4',*A4[1],102.72,('elle ne se réveillera','n',.55),('peut-être JAMAIS.','c')); say('a4',*A4[2],104.95,('La police a dit :','d')); say('a4',*A4[3],106.02,("c'était un ACCIDENT.",'c'))
+say('a4',*A4[0],101.35,('Les médecins ont dit :','d')); say('a4',*A4[1],102.72,('elle ne se réveillera','n',.55),('peut-être JAMAIS.','c')); say('a4',*A4[2],104.95,('La police a dit :','D')); say('a4',*A4[3],106.02,("c'était un ACCIDENT.",'H'))
 say('a5_3',0,.48,107.50,('Et moi…','d')); say('a5_3',1.50,2.28,108.20,("j'ai rien dit.",'n')); say('a5_3',3.12,4.20,109.70,("J'ai juste COMPTÉ.",'c'))
 for (a,b),z,n in zip(((0,.44),(1.42,1.98),(2.72,3.42),(4.16,4.82),(5.46,6.22)),(111.0,112.05,113.1,114.15,115.25),('UN.','DEUX.','TROIS.','QUATRE.','CINQ.')): say('e4_2',a,b,z+.10,(n,'c'),room='hall',gain=1.2)
 T.sort()

@@ -15,6 +15,7 @@ ST=dict(n=('CormorantGaramond.ttf',104,700,(255,255,255),(236,232,226),(14,12,26
  H=('Cinzel.ttf',104,900,(255,240,190),(238,178,84),(26,12,6),382),
  c=('Cinzel.ttf',108,900,(255,240,190),(238,178,84),(26,12,6),1366),
  d=('CormorantGaramond-Italic.ttf',98,600,(248,246,255),(214,216,238),(12,12,28),1372),
+ D=('CormorantGaramond-Italic.ttf',98,600,(248,246,255),(214,216,238),(12,12,28),388),
  e=('CormorantGaramond-Italic.ttf',112,700,(255,255,255),(226,232,246),(10,12,28),1372),
  p=('Cinzel.ttf',106,900,(238,226,255),(176,124,255),(24,8,46),1366),
  v=('Cinzel.ttf',124,900,(240,250,255),(128,196,255),(4,14,44),1350))
@@ -60,6 +61,8 @@ def titre(x,s):
         for q_ in range(7):   # les fils qui recousent
             X_=W/2-420+140*q_; k_=float(np.clip((s-1.8-.09*q_)/.14,0,1)); L_=46*k_; c_=float(cy[int(X_)]); u=(np.arange(H,dtype='f4')[:,None]-c_); v_=xs[None]-X_-u*.30; line=np.maximum(line,np.exp(-(v_/3.4)**2)*np.clip(L_-np.abs(u),0,4)/4*(k_>0)*.9)
     else: line=hal=np.zeros((H,W),'f4'); o=0
+    # fond assombri derriere le titre : l'eclair devient rouge profond
+    v_=np.exp(-np.abs((np.arange(H,dtype='f4')-1330)/470)**3.2)[:,None,None]*float(np.clip((s-.45)/.5,0,1))*out*.92; x=np.clip(x,0,1.2); x=x*(1-v_)+x**1.25*np.array([.46,.05,.12],'f4')*v_
     x=x*(1-.55*np.clip(d*1.6,0,1)[...,None]*out); x=x+g[...,None]*np.array([.40,.07,.05])*out; x=x*(1-m[...,None]*out)+col*m[...,None]*out; x=x+(hal[...,None]*np.array([1,.16,.05])*(.22+.9*o)+line[...,None]*np.array([1.5,.75,.42])*(.75+o))*out
     q=min(1,max(0,(s-1.55)/.35))*out
     if q>0:
