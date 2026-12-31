@@ -54,7 +54,7 @@ if __name__=='__main__':
         with Pool(4) as p: R=p.map(one,[(f,int(os.path.basename(f)[:-4])/24) for f in F])
         k=int(sys.argv[4]) if len(sys.argv)>4 else 6; z=float(sys.argv[5]) if len(sys.argv)>5 else .3; R=[cv2.resize(r,None,fx=z,fy=z,interpolation=cv2.INTER_AREA) for r in R]; R+= [R[0]*0]*((-len(R))%k); im=np.vstack([np.hstack(R[i:i+k]) for i in range(0,len(R),k)]); cv2.imwrite(out,im[...,::-1],[cv2.IMWRITE_JPEG_QUALITY,90])
     else:
-        fps=float(sys.argv[4]) if len(sys.argv)>4 else 24; p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-crf','15','-preset','medium','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],stdin=subprocess.PIPE)
+        fps=float(sys.argv[4]) if len(sys.argv)>4 else 24; p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-crf','19','-preset','medium','-maxrate','14M','-bufsize','28M','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',out],stdin=subprocess.PIPE)
         with Pool(4) as q:
             for r in q.imap(one,[(f,int(os.path.basename(f)[:-4])/24) for f in F],4): p.stdin.write(r.tobytes())
         p.stdin.close(); p.wait()
