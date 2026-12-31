@@ -6,3 +6,10 @@ serie/voix/*.log
 serie/**/__pycache__/
 *.exr
 serie/episodes/
+sans_cicatrice/voix/brut/
+sans_cicatrice/voix/vc/
+sans_cicatrice/voix/*.log
+sans_cicatrice/voix/mots.json
+sans_cicatrice/**/__pycache__/
+sans_cicatrice/son/*.wav
+sans_cicatrice/episodes/
