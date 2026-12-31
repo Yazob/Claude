@@ -7,7 +7,7 @@
 "to": 2.98,
 "at": 0.02,
 "room": "small",
-"gain": 1.12
+"gain": 1.45
 },
 {
 "file": "voix/choix/a0.wav",
@@ -15,7 +15,7 @@
 "to": 5.62,
 "at": 4.1,
 "room": "small",
-"gain": 1.12
+"gain": 1.6
 },
 {
 "file": "voix/choix/a1_4.wav",
@@ -23,7 +23,7 @@
 "to": 6.14,
 "at": 6.42,
 "room": "small",
-"gain": 1.12
+"gain": 1.35
 },
 {
 "file": "voix/choix/a1_4.wav",
@@ -31,7 +31,7 @@
 "to": 7.86,
 "at": 7.3,
 "room": "small",
-"gain": 1.12
+"gain": 1.4
 },
 {
 "file": "voix/choix/a1_4.wav",
@@ -518,19 +518,19 @@
 {
 "file": "son/fracture.wav",
 "at": 0,
-"gain": 0.3,
+"gain": 0.2,
 "len": 6
 },
 {
 "do": "whoosh",
 "at": 0.05,
-"gain": 0.45,
+"gain": 0.3,
 "len": 2.2
 },
 {
 "do": "whoosh",
 "at": 1.5,
-"gain": 0.4,
+"gain": 0.26,
 "len": 1.6
 },
 {
@@ -548,13 +548,13 @@
 {
 "file": "son/bete.wav",
 "at": 4.35,
-"gain": 0.7,
+"gain": 0.36,
 "len": 4.0
 },
 {
 "do": "rumble",
 "at": 4.3,
-"gain": 0.55,
+"gain": 0.35,
 "len": 3.6
 },
 {

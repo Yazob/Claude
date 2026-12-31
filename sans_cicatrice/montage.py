@@ -7,9 +7,9 @@ def say(f,a,b,at,*caps,**o):
     w=f[0]; p={**P[w],**o}; k=p.get('speed',1); L=(b-a)/k; y,sr=librosa.load(f'{D}/voix/choix/{f}.wav',sr=16000); y=y[int(a*sr):int(b*sr)]; h=int(sr/50*k); e=np.array([np.sqrt((y[i:i+h]**2).mean()) if len(y[i:i+h]) else 0 for i in range(0,len(y),h)]); e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid'); e=np.clip((e/np.percentile(e,92)-.10)*1.15,0,1)**.75
     V.append(dict(file=f'voix/choix/{f}.wav',**{'from':max(0,a),'to':b,'at':at},who=w,len=round(L,3),env=[round(float(q),2) for q in e],**p)); q=at
     for i,c in enumerate(caps): z=at+L*c[2] if len(c)>2 else at+L+.18; T.append([round(q,3),round(z,3),c[0],c[1]]); q=z
-say('a0',0,2.98,.02,('À VALCENDRE,','H',.31),('tout le monde naît','h',.72),('avec un pouvoir.','h'))
-say('a0',3.52,5.62,4.10,('Les plus forts','n',.50),('deviennent CHASSEURS.','c'))
-say('a1_4',5.54,6.14,6.42,('Des héros.','n')); say('a1_4',7.0,7.86,7.30,('Presque des DIEUX.','c'))
+say('a0',0,2.98,.02,('À VALCENDRE,','H',.31),('tout le monde naît','h',.72),('avec un pouvoir.','h'),gain=1.45)
+say('a0',3.52,5.62,4.10,('Les plus forts','n',.50),('deviennent CHASSEURS.','c'),gain=1.6)
+say('a1_4',5.54,6.14,6.42,('Des héros.','n'),gain=1.35); say('a1_4',7.0,7.86,7.30,('Presque des DIEUX.','c'),gain=1.4)
 say('a1_4',8.82,9.72,9.80,('Et les faibles ?','n')); say('a1_4',10.46,11.12,11.15,('Les faibles…','d')); say('a1_4',11.7,12.7,12.25,('on les oublie.','d'))
 say('a2_2',0,1.40,13.50,("Moi, c'est ELIAS.",'v')); say('a2_2',2.12,3.48,15.15,('Et mon pouvoir à moi…','n')); say('a2_2',4.14,4.96,16.75,('il est NUL.','c'))
 say('a2_2',5.60,6.46,17.95,('Je guéris.','v')); say('a2_2',7.08,7.70,19.25,("C'est tout.",'n')); say('a2_2',8.36,9.28,20.50,('Mais la douleur…','d')); say('a2_2',9.90,11.5,22.30,('elle, je la sens','n',.55),('EN ENTIER.','c'))
@@ -38,8 +38,8 @@ for a in T:  # un mot ne deborde pas sur le plan suivant
 json.dump(V,open(D+'/voix/voix.json','w')); json.dump(T,open(D+'/film/soustitres.json','w'),ensure_ascii=False)
 F=[]; fx=lambda do,at,g,**o:F.append(dict(do=do,at=round(at,3),gain=g,**o)); son=lambda f,at,g,**o:F.append(dict(file=f'son/{f}.wav',at=round(at,3),gain=g,**o))
 # --- 0-13 : plongee dans la ville, la bete, le chasseur
-son('pluie',0,.30,len=20.4); son('ville',0,.42,len=20.4); son('fracture',0,.30,len=6); fx('whoosh',.05,.45,len=2.2); fx('whoosh',1.5,.40,len=1.6); fx('whoosh',2.8,.35,len=1.1); fx('sparkle',2.9,.05,len=1.0)
-son('bete',4.35,.70,len=4.0); fx('rumble',4.3,.55,len=3.6); fx('step',4.6,.3); fx('step',5.0,.3); fx('step',5.4,.3); fx('ring',5.0,.10,len=1.6,freq=1480,echo=.5); fx('cloth',5.6,.25)
+son('pluie',0,.30,len=20.4); son('ville',0,.42,len=20.4); son('fracture',0,.20,len=6); fx('whoosh',.05,.30,len=2.2); fx('whoosh',1.5,.26,len=1.6); fx('whoosh',2.8,.35,len=1.1); fx('sparkle',2.9,.05,len=1.0)
+son('bete',4.35,.36,len=4.0); fx('rumble',4.3,.35,len=3.6); fx('step',4.6,.3); fx('step',5.0,.3); fx('step',5.4,.3); fx('ring',5.0,.10,len=1.6,freq=1480,echo=.5); fx('cloth',5.6,.25)
 fx('boom',5.90,.55,len=1.2); fx('crack',5.92,.35); fx('whoosh',5.92,.65,len=.9); fx('ring',6.6,.10,len=1.4,freq=1760); fx('heart',7.35,.5,dry=True); fx('heart',7.95,.5,dry=True); fx('riser',7.4,.22,len=1.12)
 son('choc',H1,.85,len=4.5); fx('hit',H1,1.0); fx('crash',H1,.6,len=2.2); fx('glass',H1+.03,.30); fx('ring',H1,.22,len=2.0,freq=880); son('bete',H1+.12,.50,len=2.4,pan=.2)
 for k in range(5): fx('crash',9.75+.55*k,.045,len=.9,pan=.5*(-1)**k)     # la foule qui applaudit, loin
