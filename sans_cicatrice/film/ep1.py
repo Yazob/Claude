@@ -26,7 +26,7 @@ H1=8.55; H2=35.95; H3=78.95; H4=91.5
 class Film:
     def __init__(F,res=(576,1024),spp=7):
         w=F.w=Monde(res,spp); W,K=w.W,w.K; F.E=Elias(W,K); F.L=Elena(W,K); F.D,F.M,F.S,F.N,F.V=bande(W,K); F.C=Chasseur(W,K); F.B=Bete(W); F.P=[passant(W,K,i,i in(0,3,5,6)) for i in range(8)]
-        F.pp=Parapluie(W,K); F.om=toy(); om=orange_mesh(); s=new('orange'); n=s.noise(s.obj(),14,2); F.orm=s.out(s.bsdf(s.mix(s.lin(n,.3,.7),(.80,.24,.015),(.95,.36,.03)),.38,0,s.bump(n,.25,.03),spec=.5)); F.O=[add(om,F.orm,None,W,.62) for _ in range(12)]
+        F.pp=Parapluie(W,K,neuf=True); F.om=toy(); om=orange_mesh(); s=new('orange'); n=s.noise(s.obj(),14,2); F.orm=s.out(s.bsdf(s.mix(s.lin(n,.3,.7),(.80,.24,.015),(.95,.36,.03)),.38,0,s.bump(n,.25,.03),spec=.5)); F.O=[add(om,F.orm,None,W,.62) for _ in range(12)]
         F.sac=grp(None,W); add(smooth(mesh_from(*revol([(0,-1.6),(1.05,-1.6),(1.15,-1.5),(1.28,1.0),(1.36,1.25),(1.2,1.2),(1.1,.6),(0,.5)],14))),plain((.34,.20,.09),.9,0,.6,1.4,.4),None,F.sac); [add(om,F.orm,(.55*sin(i*2.1),1.05+.18*(i%2),.55*cos(i*2.1)),F.sac,.60) for i in range(4)]
         F.flam=glow((1,.42,.10),16,'flamme'); v,T=gsph(12,9); F.fl=[add(smooth(mesh_from(v*np.array([.7,1.15,.7]),T)),F.flam,None,W) for _ in(0,)]; F.goute=[add(smooth(mesh_from(v,T)),glow((.25,.6,1),5,'eau'),None,W,.22) for _ in range(7)]
         # radiographie : os lumineux de l'avant-bras qui se brise
@@ -258,7 +258,7 @@ def marche(F,t,s,k=1,z=CZ,v=2.6,dx=0):
     E,L=F.E,F.L; ph=.6+s*v; pas(E,ph,.8*k,t); pas(L,ph*1.0+.35,.8*k,t); zz=z-E.walkZ(ph)*.8; tourne(E,2.9+dx,0,zz,pi); tourne(L,-2.0+dx,0,zz+.3,pi); E.headPose(.02,-.28,.04); L.headPose(.03,.30,-.04)
     for i in(0,1): E.bras(i,(1.05,2.2,3.3),(1,-.1,-.6),(-.9,.1,.6),(-.3,0,-1),'relax')
     F.sac.parent=E.torso; F.sac.location=(0,2.5,3.35); F.sac.rotation_quaternion=XYZ(.1,0,0); [setattr(o,'hide_render',False) for o in F.sac.children]
-    L.bras(1); L.bras(0); L.grip(F.pp.g,1,(1.9,5.0,2.5),(.02,1,.02)); F.pp.g.parent=L.torso; F.pp.g.location=(1.7,13.0,2.4); F.pp.g.rotation_quaternion=XYZ(.02*sin(t*2),.3,-.05); [setattr(o,'hide_render',False) for o in F.pp.objs]; return zz
+    L.bras(1); L.bras(0,(2.45,1.1,.7+.35*sin(t*4.2)),(1,-.1,-.6),(-.12,-1,.25),(-.6,0,-1),'relax'); L.grip(F.pp.g,1,(1.9,5.0,2.5),(.02,1,.02)); F.pp.g.parent=L.torso; F.pp.g.location=(1.7,13.0,2.4); F.pp.g.rotation_quaternion=XYZ(.02*sin(t*2),.3,-.05); [setattr(o,'hide_render',False) for o in F.pp.objs]; return zz
 # 15 ---- le parapluie rouge
 @shot(62.15,66.0,2.35)
 def s15(F,w,t,s,q):
@@ -281,7 +281,7 @@ def s17(F,w,t,s,q):
     F.base('rue loin','attaque',t=t,who='EL'); E,L=F.E,F.L; me=mouth('e',t); g=io((s-.15)/2.6); fl=lambda i,h:h*io((s-.10-.05*i)/3.2); z0=CZ-9
     [setattr(c[0],'location',tuple(c[1]+V(0,(5+3*i)*io((s-.3*i)/3.4),0))) for i,c in enumerate(w.cars)]; [setattr(c[0],'rotation_quaternion',XYZ(.10*g*sin(s+i),c[2]+.12*g*s*.3,.22*g*(-1)**i)) for i,c in enumerate(w.cars)]
     ly=6.5*io((s-.3)/3.2); L.stand(t*.8,1,lean=-.10,feet=((-1.0,1.5,-.5*g),(1.1,1.22+.9*g,.3*g)),ft=(.5*g,.3*g)); L.headPose(-.05,.25,.05); L.bras(0,v3((3.2,1,1.2),(4.2,3.2+.3*sin(t*2),1.4),g),(1,-.1,-.5),(.6,.1,.8),(-.4,-1,0),'open'); L.bras(1,v3((2,3,2.4),(4.0,3.8,.6),g),(1,-.1,-.5),(.6,.4,.6),(-.4,-1,0),'open'); tourne(L,-3.2,ly,z0+3,pi-.35+.12*sin(s),-.12*g,.10*g); L.expr(eye=1,wide=1.12,mouth=.35,brow=.9,slant=-.7,look=(-.5,-.4))
-    P=F.pp.g; P.parent=w.W; P.location=(-6.5-1.2*g,9.5+9*g,z0+2.5); P.rotation_quaternion=XYZ(.35*g,.5*s,.5*g); [setattr(o,'hide_render',False) for o in F.pp.objs]
+    P=F.pp.g; P.parent=w.W; P.location=(-8.2-1.2*g,9.5+9*g,z0+8.5); P.rotation_quaternion=XYZ(.35*g,.5*s,.5*g); [setattr(o,'hide_render',False) for o in F.pp.objs]
     for i,o in enumerate(F.O): r=np.random.RandomState(i+40).rand(4); o.hide_render=False; h=(2.5+11*r[1])*io((s-.10*r[3])/3.0); o.location=(-5+12*r[0],.6+h,z0-5.5+11*r[2]); o.rotation_quaternion=XYZ(s*(r[1]-.5)*2,s*r[0],0)
     ru=max(0,s-.5); tourne(E,mixf(4.4,2.2,ss(.4,4.6,s)),.15*g*sin(t*4)+.5*g,z0+mixf(1.5,2.5,ss(.4,4.6,s)),pi+1.15); E.walk(1+ru*3.0*(1-.5*g),.9,t); E.headPose(-.22-.10*me,.05,.05*sin(t*13)*me); E.bras(1,(2.3,5.0+.2*me,4.0),(1,-.3,-.3),(-.1,.5,1),(-.4,-.8,.2),'open'); E.bras(0,(2.4,4.0,3.9),(1,-.2,-.4),(-.1,.3,1),(-.4,-.8,.2),'open'); E.expr(eye=1,wide=1.10,cri=max(me,.12),brow=.9,slant=-.75,look=(.15,.5),sang=0)
     tt=ralenti(s,.05,99,100,.3,.05); w.gouttes.snow(70.45+.35*s,(0,10,z0-2),(34,26,36),v=(.1,2.6*g,.05),sz=.055,turb=.25); setglow(w.gmat,(.45,.50,1),.8); w.cailloux(s,(0,0,z0),(24,0,22),7*g,.26); setglow(w.viol,None,10); w.bulle((-3.2,ly+7.5,z0+3),8.4,.9*g)

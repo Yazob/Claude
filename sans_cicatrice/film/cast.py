@@ -131,8 +131,18 @@ def bande(W,K):
     V_=Harceleur(W,K,'victor',(.30,.165,.105),((255,170,60),(130,50,0)),(16,10,10),'hVictor',(.018,.014,.016),2.95,1.42,1.24,ex=.215)
     for o in N.tel.children: N.objs.append(o)
     return D,M,S,N,V_
+def toile(nq=9,nr=16):
+    "toile de parapluie : 8 pans tendus entre les baleines, bord en festons"
+    n=8*nq; V=[(0,.03,0)]; T=[]
+    for j in range(1,nr+1):
+        for i in range(n):
+            u=(i%nq)/nq; a=(i/nq+.5)*pi/4; f=sin(pi*u); e=j/nr; r=e*(5.85-.50*f*e**4); V.append((sin(a)*r,-r*r*.062+.03+.20*f*e*(1-.35*e),cos(a)*r))
+    for i in range(n): T.append((0,1+i,1+(i+1)%n))
+    for j in range(nr-1):
+        for i in range(n): p=1+j*n+i; q=1+j*n+(i+1)%n; T+=[(p,p+n,q+n),(p,q+n,q)]
+    return mesh_from(np.array(V,'f4'),np.array(T,'i4'),None,'toile')
 class Parapluie:
-    def __init__(s,par,K,col=(.62,.015,.02)):
-        s.g=grp(None,par); m=new('toile'); o=m.obj(); a=m.ma('ARCTAN2',m.xyz(o)[0],m.xyz(o)[2]); n=m.noise(o,1.0,3); v=m.lin(n,.3,.7,.8,1.15); c=m.mix(1,col,m.n('CombineColor',i_0=v,i_1=v,i_2=v),'MULTIPLY'); d=m.n('BsdfTranslucent',i_0=c); mt=m.out(m.n('MixShader',i_0=.35,i_1=m.bsdf(c,.35,0,spec=.4),i_2=d)); add(geo('pToile'),mt,None,s.g); L=[(*gtube([(0,1.1,0),(0,-7.6,0)]+[(0,-7.6-.7*sin(q),.7-.7*cos(q)) for q in np.linspace(.2,pi,8)],[.09]*2+[.13]*8,8),mtx(),(.12,.05,.025,5))]
+    def __init__(s,par,K,col=(.62,.015,.02),neuf=False):
+        s.g=grp(None,par); m=new('toile'); o=m.obj(); a=m.ma('ARCTAN2',m.xyz(o)[0],m.xyz(o)[2]); n=m.noise(o,1.0,3); v=m.lin(n,.3,.7,.8,1.15); c=m.mix(1,col,m.n('CombineColor',i_0=v,i_1=v,i_2=v),'MULTIPLY'); d=m.n('BsdfTranslucent',i_0=c); mt=m.out(m.n('MixShader',i_0=.35,i_1=m.bsdf(c,.35,0,spec=.4),i_2=d)); add(toile() if neuf else geo('pToile'),mt,None,s.g); L=[(*gtube([(0,1.1,0),(0,-7.6,0)]+[(0,-7.6-.7*sin(q),.7-.7*cos(q)) for q in np.linspace(.2,pi,8)],[.09]*2+[.13]*8,8),mtx(),(.12,.05,.025,5))]
         for i in range(8): q=(i+.5)*pi/4; L.append((*gtube([(sin(q)*r,-r*r*.062-.09,cos(q)*r) for r in np.linspace(0,5.5,8)],.035,5),mtx(),(.5,.5,.52,2)))
         add(merged(L,'baleines'),K.toy,None,s.g); s.objs=[o for o in s.g.children_recursive if o.type=='MESH']
