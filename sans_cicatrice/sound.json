@@ -2,520 +2,524 @@
 "length": 121.5,
 "voices": [
 {
-"file": "voix/choix2/a1_1.wav",
+"file": "voix/choix3/a1.wav",
 "from": 0.05,
-"to": 3.0,
+"to": 2.27,
 "at": 0.02,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 2.64,
+"to": 4.02,
+"at": 3.95,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 4.24,
+"to": 4.82,
+"at": 6.25,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/a1_1.wav",
-"from": 3.76,
-"to": 5.39,
-"at": 4.1,
+"file": "voix/choix3/a1.wav",
+"from": 5.34,
+"to": 6.17,
+"at": 7.2,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 6.59,
+"to": 7.28,
+"at": 9.75,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 7.59,
+"to": 8.24,
+"at": 10.85,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 8.36,
+"to": 8.98,
+"at": 11.85,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 9.3,
+"to": 10.35,
+"at": 13.45,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 10.55,
+"to": 11.53,
+"at": 14.95,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 11.64,
+"to": 12.3,
+"at": 16.5,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 12.59,
+"to": 13.23,
+"at": 17.9,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix3/a1.wav",
+"from": 13.33,
+"to": 13.85,
+"at": 19.05,
 "room": "small",
 "gain": 1.75
 },
 {
-"file": "voix/choix2/a1_1.wav",
-"from": 6.33,
-"to": 7.17,
-"at": 6.38,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a1_1.wav",
-"from": 8.24,
-"to": 9.28,
-"at": 7.32,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a1_1.wav",
-"from": 10.03,
-"to": 10.79,
-"at": 9.8,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a1_1.wav",
-"from": 11.69,
-"to": 12.32,
-"at": 11.1,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a1_1.wav",
-"from": 13.0,
-"to": 13.71,
-"at": 12.2,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 0.08,
-"to": 1.48,
-"at": 13.5,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 1.8,
-"to": 3.02,
-"at": 15.15,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 3.62,
-"to": 4.42,
-"at": 16.75,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 5.0,
-"to": 5.72,
-"at": 17.95,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 6.45,
-"to": 6.96,
-"at": 19.2,
-"room": "small",
-"gain": 1.5
-},
-{
-"file": "voix/choix2/a2_c1.wav",
-"from": 7.88,
-"to": 8.7,
+"file": "voix/choix3/a2b.wav",
+"from": 0,
+"to": 0.86,
 "at": 20.5,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/a2_c1.wav",
-"from": 9.25,
-"to": 11.52,
-"at": 22.05,
+"file": "voix/choix3/a2b.wav",
+"from": 1.03,
+"to": 1.58,
+"at": 21.98,
+"room": "small",
+"gain": 1.45
+},
+{
+"file": "voix/choix3/a2b.wav",
+"from": 1.86,
+"to": 2.69,
+"at": 22.6,
+"room": "small",
+"gain": 1.45
+},
+{
+"file": "voix/choix3/a2b.wav",
+"from": 2.78,
+"to": 3.6,
+"at": 23.42,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/d1_1.wav",
-"from": 0.05,
-"to": 1.51,
+"file": "voix/choix3/d1.wav",
+"from": 0,
+"to": 1.47,
 "at": 24.58,
 "room": "small",
-"gain": 1.45,
-"speed": 0.88
+"gain": 1.2
 },
 {
-"file": "voix/choix2/d1_1.wav",
-"from": 2.0,
-"to": 2.8,
-"at": 26.9,
+"file": "voix/choix3/d1.wav",
+"from": 1.77,
+"to": 2.54,
+"at": 26.75,
 "room": "small",
-"gain": 1.45,
+"gain": 1.2,
 "speed": 0.92
 },
 {
-"file": "voix/choix2/m1_2.wav",
-"from": 0.08,
-"to": 1.86,
+"file": "voix/choix3/m1.wav",
+"from": 0,
+"to": 0.8,
 "at": 28.1,
-"room": "hall",
-"gain": 1.1,
-"pitch": 0.8
-},
-{
-"file": "voix/choix2/m1_2.wav",
-"from": 2.12,
-"to": 3.06,
-"at": 29.88,
-"room": "hall",
-"gain": 1.1,
-"pitch": 0.8
-},
-{
-"file": "voix/choix2/m1_2.wav",
-"from": 3.3,
-"to": 4.44,
-"at": 30.85,
-"room": "hall",
-"gain": 1.1,
-"pitch": 0.8
-},
-{
-"file": "voix/choix2/m1_2.wav",
-"from": 4.64,
-"to": 5.62,
-"at": 32.05,
-"room": "hall",
-"gain": 1.1,
-"pitch": 0.8
-},
-{
-"file": "voix/choix2/a3_c3.wav",
-"from": 0.54,
-"to": 1.39,
-"at": 33.35,
 "room": "small",
-"gain": 1.5
+"gain": 1.05,
+"pitch": 0.9,
+"speed": 0.85
 },
 {
-"file": "voix/choix2/a3_c3.wav",
-"from": 2.09,
-"to": 3.37,
-"at": 34.48,
+"file": "voix/choix3/m1.wav",
+"from": 1.0,
+"to": 1.51,
+"at": 29.7,
 "room": "small",
-"gain": 1.5
+"gain": 1.05,
+"pitch": 0.9,
+"speed": 0.9
 },
 {
-"file": "voix/choix2/a3_c3.wav",
-"from": 3.65,
-"to": 4.24,
+"file": "voix/choix3/m1.wav",
+"from": 1.51,
+"to": 2.43,
+"at": 30.75,
+"room": "small",
+"gain": 1.05,
+"pitch": 0.9,
+"speed": 0.9
+},
+{
+"file": "voix/choix3/m1.wav",
+"from": 2.49,
+"to": 3.0,
+"at": 32.02,
+"room": "small",
+"gain": 1.05,
+"pitch": 0.9,
+"speed": 0.9
+},
+{
+"file": "voix/choix3/a3.wav",
+"from": 0,
+"to": 0.72,
+"at": 33.3,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix3/a3.wav",
+"from": 1.04,
+"to": 2.05,
+"at": 34.45,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a3.wav",
+"from": 2.26,
+"to": 2.78,
 "at": 37.25,
 "room": "small",
-"gain": 1.5
+"gain": 1.7
 },
 {
-"file": "voix/choix2/a3_c3.wav",
-"from": 4.74,
-"to": 6.07,
-"at": 38.3,
+"file": "voix/choix3/a3.wav",
+"from": 2.78,
+"to": 4.05,
+"at": 38.1,
 "room": "small",
-"gain": 1.5
+"gain": 1.75
 },
 {
-"file": "voix/choix2/a3_c3.wav",
-"from": 6.62,
-"to": 7.8,
-"at": 40.05,
+"file": "voix/choix3/a3.wav",
+"from": 4.38,
+"to": 5.43,
+"at": 39.95,
 "room": "small",
-"gain": 1.5
+"gain": 1.2
 },
 {
-"file": "voix/choix2/l1_1.wav",
-"from": 0.05,
-"to": 0.73,
+"file": "voix/choix3/l1.wav",
+"from": 0,
+"to": 0.67,
 "at": 42.95,
 "room": "small",
-"gain": 1.3,
-"speed": 0.9
+"gain": 1.15
 },
 {
-"file": "voix/choix2/l1_1.wav",
-"from": 1.47,
-"to": 2.82,
+"file": "voix/choix3/l1.wav",
+"from": 1.68,
+"to": 2.78,
 "at": 44.5,
 "room": "small",
-"gain": 1.3,
+"gain": 1.15,
+"speed": 0.85
+},
+{
+"file": "voix/choix3/l1.wav",
+"from": 2.78,
+"to": 3.24,
+"at": 46.7,
+"room": "small",
+"gain": 1.15,
 "speed": 0.9
 },
 {
-"file": "voix/choix2/l1_1.wav",
-"from": 3.73,
-"to": 4.05,
-"at": 46.75,
-"room": "small",
-"gain": 1.3
-},
-{
-"file": "voix/choix2/l1_1.wav",
-"from": 4.57,
-"to": 5.55,
+"file": "voix/choix3/l1.wav",
+"from": 3.55,
+"to": 4.32,
 "at": 47.55,
 "room": "small",
-"gain": 1.3,
+"gain": 1.15,
+"speed": 0.85
+},
+{
+"file": "voix/choix3/e1.wav",
+"from": 0,
+"to": 0.92,
+"at": 48.95,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/e1.wav",
+"from": 1.29,
+"to": 2.28,
+"at": 50.0,
+"room": "small",
+"gain": 1.55
+},
+{
+"file": "voix/choix3/e2.wav",
+"from": 0,
+"to": 1.54,
+"at": 51.2,
+"room": "small",
+"gain": 1.15,
 "speed": 0.92
 },
 {
-"file": "voix/choix2/e1_c2.wav",
-"from": 0.38,
-"to": 1.15,
-"at": 48.95,
-"room": "small",
-"gain": 1.35,
-"speed": 0.9
-},
-{
-"file": "voix/choix2/e1_c2.wav",
-"from": 1.64,
-"to": 2.43,
-"at": 50.02,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e2_c3.wav",
-"from": 0.63,
-"to": 1.15,
-"at": 51.2,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e2_c3.wav",
-"from": 1.43,
-"to": 2.37,
-"at": 51.95,
-"room": "small",
-"gain": 1.35,
-"speed": 0.88
-},
-{
-"file": "voix/choix2/e2_c3.wav",
-"from": 2.69,
-"to": 3.21,
+"file": "voix/choix3/e2.wav",
+"from": 1.83,
+"to": 2.29,
 "at": 53.38,
 "room": "small",
-"gain": 1.35
+"gain": 1.8
 },
 {
-"file": "voix/choix2/e2_c3.wav",
-"from": 3.79,
-"to": 5.41,
+"file": "voix/choix3/e2.wav",
+"from": 2.65,
+"to": 4.28,
 "at": 54.05,
 "room": "small",
-"gain": 1.35,
-"speed": 0.86
-},
-{
-"file": "voix/choix2/e2_c3.wav",
-"from": 6.38,
-"to": 7.16,
-"at": 56.48,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/l2_c4.wav",
-"from": 0.29,
-"to": 1.54,
-"at": 57.95,
-"room": "small",
-"gain": 1.3,
-"speed": 0.86
-},
-{
-"file": "voix/choix2/l2_c4.wav",
-"from": 1.88,
-"to": 3.39,
-"at": 60.02,
-"room": "small",
-"gain": 1.3,
-"speed": 0.86
-},
-{
-"file": "voix/choix2/d2_c3.wav",
-"from": 0.52,
-"to": 2.16,
-"at": 66.1,
-"room": "small",
-"gain": 1.45
-},
-{
-"file": "voix/choix2/d2_c3.wav",
-"from": 2.82,
-"to": 4.26,
-"at": 67.95,
-"room": "small",
-"gain": 1.45,
-"speed": 0.86
-},
-{
-"file": "voix/choix2/d2_c3.wav",
-"from": 4.65,
-"to": 5.18,
-"at": 70.12,
-"room": "hall",
-"gain": 1.6
-},
-{
-"file": "voix/choix2/e3_k3.wav",
-"from": 0.13,
-"to": 0.51,
-"at": 71.7,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e3_k3.wav",
-"from": 0.8,
-"to": 1.35,
-"at": 72.25,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e3_k3.wav",
-"from": 1.65,
-"to": 2.2,
-"at": 73.05,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e3_k3.wav",
-"from": 2.43,
-"to": 2.94,
-"at": 74.0,
-"room": "small",
-"gain": 1.35
-},
-{
-"file": "voix/choix2/e3_k3.wav",
-"from": 3.16,
-"to": 3.82,
-"at": 74.66,
-"room": "hall",
-"gain": 1.6,
-"speed": 0.86
-},
-{
-"file": "voix/choix2/l3_c3.wav",
-"from": 0.93,
-"to": 1.54,
-"at": 75.92,
-"room": "small",
-"gain": 1.3
-},
-{
-"file": "voix/choix2/l3_c3.wav",
-"from": 2.02,
-"to": 3.76,
-"at": 76.92,
-"room": "small",
-"gain": 1.3
-},
-{
-"file": "voix/choix2/d3_c4.wav",
-"from": 0.29,
-"to": 0.67,
-"at": 95.25,
-"room": "small",
-"gain": 1.45
-},
-{
-"file": "voix/choix2/d3_c4.wav",
-"from": 1.05,
-"to": 2.04,
-"at": 95.95,
-"room": "small",
-"gain": 1.45,
+"gain": 1.5,
 "speed": 0.9
 },
 {
-"file": "voix/choix2/a4_c2.wav",
-"from": 0.37,
-"to": 1.34,
+"file": "voix/choix3/e2.wav",
+"from": 4.54,
+"to": 5.4,
+"at": 56.35,
+"room": "small",
+"gain": 1.45
+},
+{
+"file": "voix/choix3/l2.wav",
+"from": 0,
+"to": 1.26,
+"at": 57.95,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/l2.wav",
+"from": 2.02,
+"to": 3.15,
+"at": 60.0,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/d2.wav",
+"from": 0,
+"to": 1.6,
+"at": 66.1,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/d2.wav",
+"from": 2.17,
+"to": 3.41,
+"at": 68.05,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/d2.wav",
+"from": 3.41,
+"to": 3.9,
+"at": 69.95,
+"room": "hall",
+"gain": 1.4
+},
+{
+"file": "voix/choix3/e3.wav",
+"from": 0,
+"to": 0.41,
+"at": 71.7,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/e3.wav",
+"from": 0.72,
+"to": 1.2,
+"at": 72.25,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/e3.wav",
+"from": 1.45,
+"to": 1.93,
+"at": 73.05,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/e3.wav",
+"from": 1.96,
+"to": 2.42,
+"at": 74.0,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/e3.wav",
+"from": 2.47,
+"to": 3.04,
+"at": 74.66,
+"room": "hall",
+"gain": 1.5,
+"speed": 0.8
+},
+{
+"file": "voix/choix3/l3.wav",
+"from": 0,
+"to": 0.68,
+"at": 75.92,
+"room": "small",
+"gain": 1.15
+},
+{
+"file": "voix/choix3/l3.wav",
+"from": 1.37,
+"to": 2.45,
+"at": 76.95,
+"room": "small",
+"gain": 1.15,
+"speed": 0.85
+},
+{
+"file": "voix/choix3/d3.wav",
+"from": 0.23,
+"to": 2.1,
+"at": 95.25,
+"room": "small",
+"gain": 1.2
+},
+{
+"file": "voix/choix3/a4.wav",
+"from": 0,
+"to": 1.04,
 "at": 101.35,
 "room": "small",
-"gain": 1.5
+"gain": 1.2
 },
 {
-"file": "voix/choix2/a4_c2.wav",
-"from": 1.73,
-"to": 3.46,
-"at": 102.68,
+"file": "voix/choix3/a4.wav",
+"from": 1.26,
+"to": 3.42,
+"at": 102.6,
 "room": "small",
-"gain": 1.5
+"gain": 1.45
 },
 {
-"file": "voix/choix2/a4_c2.wav",
-"from": 4.13,
-"to": 4.97,
-"at": 104.9,
+"file": "voix/choix3/a4.wav",
+"from": 3.66,
+"to": 4.59,
+"at": 105.0,
 "room": "small",
-"gain": 1.5
+"gain": 1.4
 },
 {
-"file": "voix/choix2/a4_c2.wav",
-"from": 5.24,
-"to": 6.31,
+"file": "voix/choix3/a4.wav",
+"from": 4.68,
+"to": 5.78,
 "at": 106.0,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/a5_c2.wav",
-"from": 0.46,
-"to": 0.94,
-"at": 107.5,
+"file": "voix/choix3/a5.wav",
+"from": 0,
+"to": 0.46,
+"at": 107.45,
 "room": "small",
-"gain": 1.5
+"gain": 1.95
 },
 {
-"file": "voix/choix2/a5_c2.wav",
-"from": 1.68,
-"to": 2.42,
+"file": "voix/choix3/a5.wav",
+"from": 0.94,
+"to": 1.68,
 "at": 108.35,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/a5_c2.wav",
-"from": 3.11,
-"to": 4.09,
-"at": 109.7,
+"file": "voix/choix3/a5.wav",
+"from": 2.4,
+"to": 3.56,
+"at": 109.6,
 "room": "small",
 "gain": 1.5
 },
 {
-"file": "voix/choix2/e4_g1.wav",
-"from": 0.56,
-"to": 0.84,
-"at": 111.1,
+"file": "voix/choix3/e4.wav",
+"from": 0.01,
+"to": 0.33,
+"at": 111.08,
 "room": "hall",
-"gain": 1.5
+"gain": 1.6
 },
 {
-"file": "voix/choix2/e4_g1.wav",
-"from": 1.2,
-"to": 1.59,
-"at": 112.14999999999999,
+"file": "voix/choix3/e4.wav",
+"from": 1.03,
+"to": 1.45,
+"at": 112.13,
 "room": "hall",
-"gain": 1.5
+"gain": 1.6
 },
 {
-"file": "voix/choix2/e4_g1.wav",
-"from": 1.99,
-"to": 2.37,
-"at": 113.19999999999999,
+"file": "voix/choix3/e4.wav",
+"from": 2.11,
+"to": 2.46,
+"at": 113.17999999999999,
 "room": "hall",
-"gain": 1.5
+"gain": 1.6
 },
 {
-"file": "voix/choix2/e4_g1.wav",
-"from": 2.67,
-"to": 3.02,
-"at": 114.25,
+"file": "voix/choix3/e4.wav",
+"from": 3.31,
+"to": 3.7,
+"at": 114.23,
 "room": "hall",
-"gain": 1.5
+"gain": 1.6
 },
 {
-"file": "voix/choix2/e4_g1.wav",
-"from": 3.24,
-"to": 3.65,
-"at": 115.35,
+"file": "voix/choix3/e4.wav",
+"from": 4.27,
+"to": 4.73,
+"at": 115.33,
 "room": "hall",
-"gain": 1.5
+"gain": 1.6
 }
 ],
 "fx": [
+{
+"file": "son/musique.flac",
+"at": 0,
+"gain": 0.55
+},
 {
 "file": "son/pluie.wav",
 "at": 0,
@@ -561,7 +565,7 @@
 {
 "file": "son/bete.wav",
 "at": 4.35,
-"gain": 0.36,
+"gain": 0.3,
 "len": 4.0
 },
 {
@@ -601,8 +605,8 @@
 {
 "do": "boom",
 "at": 5.9,
-"gain": 0.55,
-"len": 1.2
+"gain": 0.5,
+"len": 0.5
 },
 {
 "do": "crack",
@@ -749,7 +753,7 @@
 {
 "file": "son/guerison.wav",
 "at": 17.85,
-"gain": 0.62
+"gain": 0.38
 },
 {
 "do": "sparkle",
@@ -949,7 +953,7 @@
 {
 "file": "son/guerison.wav",
 "at": 37.05,
-"gain": 0.95
+"gain": 0.55
 },
 {
 "file": "son/os1.wav",
@@ -1908,28 +1912,23 @@
 35.93
 ]
 ],
-"duck": 2.4,
+"duck": 1.5,
 "music": {
-"gain": 0.85,
 "hits": [
 8.55,
 35.95,
 91.5,
 117.25
 ],
-"mute": [
-[
-37.3,
-64.3
+"cuts": [
+{
+"at": 0,
+"len": 121.5,
+"gain": 1,
+"from": 0
+}
 ],
-[
-78.93,
-86.9
-],
-[
-97.6,
-110.9
-]
-]
+"file": "son/morceau_cale.wav",
+"gain": 0.5
 }
 }

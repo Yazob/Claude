@@ -1,0 +1,17 @@
+T=[
+('a2b','E','sincère, la voix se serre un peu, il appuie les derniers mots',"Mais la douleur... elle, je la sens en entier."),
+('a3','E','ton sec et amer, colère contenue qui monte, naturel',"Ils sont cinq. Et ils ont compris un truc. Sur moi... ça laisse pas de cicatrice. Alors ils s'arrêtent jamais."),
+('e1','E','petit rire gêné, ton léger et rassurant, il ment à sa mère',"C'est rien, maman. Je suis tombé."),
+('e2','E','plein d\'espoir et de tendresse, sourire dans la voix, ému',"Un jour, je serai chasseur. Et toi... t'auras plus jamais besoin de travailler. Je te le promets."),
+('e3','E','panique, désespoir, il supplie puis il hurle',"Non... pas elle. Pas elle ! Maman ! MAMAN !"),
+('a4','E','au bord des larmes, la gorge serrée, puis dégoûté par le mensonge',"Les médecins ont dit : elle ne se réveillera peut-être jamais. La police a dit : c'était un accident."),
+('a5','E','froid, déterminé, menaçant, voix grave et posée',"Et moi ? J'ai rien dit. J'ai juste compté."),
+('e4','E','froid et menaçant, la haine monte à chaque nombre, longues pauses',"Un. Deux. Trois. Quatre. Cinq."),
+('l1','L','Femme française de 40 ans, mère, voix douce et chaude, jeu de cinéma naturel, contente puis soudain inquiète',"Elias ? T'es rentré tard, mon cœur. Attends... c'est quoi, ce sang ?"),
+('l2','L','émue aux larmes, pleine d\'amour',"Reste en vie, Elias. C'est tout ce que je te demande."),
+('l3','L','elle a peur, voix tremblante, elle rassure son fils avec amour',"Elias... Ferme les yeux, mon cœur."),
+('d1','D','Jeune homme français de 20 ans, voix grave, arrogant, moqueur et calme, méchant de série, jeu de cinéma naturel',"Alors, le cafard ? On recommence ?"),
+('d2','D','calme et cruel, il savoure, puis lâche la fin comme un coup',"Tu guéris de tout, c'est ça ? On va voir si tu guéris... de ça !"),
+('d3','D','terrifié, la voix qui tremble, souffle court',"C'est... c'est quoi, ce truc ?!"),
+('m1','M','Jeune homme français de 21 ans, colosse, voix très grave et rauque, brute qui rigole, jeu de cinéma naturel',"Vas-y, lâche-toi ! De toute façon, demain il a plus rien ! Ha ha ha !"),
+]

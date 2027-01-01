@@ -1,34 +1,35 @@
 # une seule table pour tout : voix (morceaux et instants), sous-titres, bruitages -> voix/voix.json, film/soustitres.json, sound.json
 import json,numpy as np,librosa,os
 D=os.path.dirname(os.path.abspath(__file__)); V=[]; T=[]; H1,H2,H3,H4,TT,FIN=8.55,35.95,78.95,91.5,117.25,121.5
-P=dict(a=dict(room='small',gain=1.5),e=dict(room='small',gain=1.35),l=dict(room='small',gain=1.3),d=dict(room='small',gain=1.45),m=dict(room='hall',gain=1.1,pitch=.80))
+P=dict(a=dict(room='small',gain=1.2),e=dict(room='small',gain=1.15),l=dict(room='small',gain=1.15),d=dict(room='small',gain=1.2),m=dict(room='small',gain=1.05,pitch=.9))
 def say(f,a,b,at,*caps,**o):
     """morceau a-b du fichier f place a l'instant at ; caps = (mots, style, fraction de fin)"""
-    w=f[0]; p={**P[w],**o}; k=p.get('speed',1); L=(b-a)/k; y,sr=librosa.load(f'{D}/voix/choix2/{f}.wav',sr=16000); y=y[int(a*sr):int(b*sr)]; h=int(sr/50*k); e=np.array([np.sqrt((y[i:i+h]**2).mean()) if len(y[i:i+h]) else 0 for i in range(0,len(y),h)]); e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid'); e=np.clip((e/np.percentile(e,92)-.10)*1.15,0,1)**.75
-    V.append(dict(file=f'voix/choix2/{f}.wav',**{'from':max(0,a),'to':b,'at':at},who=w,len=round(L,3),env=[round(float(q),2) for q in e],**p)); q=at
+    w=f[0]; p={**P[w],**o}; k=p.get('speed',1); L=(b-a)/k; y,sr=librosa.load(f'{D}/voix/choix3/{f}.wav',sr=16000); y=y[int(a*sr):int(b*sr)]; h=int(sr/50*k); e=np.array([np.sqrt((y[i:i+h]**2).mean()) if len(y[i:i+h]) else 0 for i in range(0,len(y),h)]); e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid'); e=np.clip((e/np.percentile(e,92)-.10)*1.15,0,1)**.75
+    V.append(dict(file=f'voix/choix3/{f}.wav',**{'from':max(0,a),'to':b,'at':at},who=w,len=round(L,3),env=[round(float(q),2) for q in e],**p)); q=at
     for i,c in enumerate(caps): z=at+L*c[2] if len(c)>2 else at+L+.18; T.append([round(q,3),round(z,3),c[0],c[1]]); q=z
-# voix v2 : jeu plein, emotion franche (voix/gen3.py + voix/clone.py)
-say('a1_1',.05,3.0,.02,('À VALCENDRE,','H',.31),('tout le monde naît','h',.68),('avec un pouvoir.','h'))
-say('a1_1',3.76,5.39,4.10,('Les plus forts','n',.42),('deviennent CHASSEURS.','c'),gain=1.75)
-say('a1_1',6.33,7.17,6.38,('Des héros.','n')); say('a1_1',8.24,9.28,7.32,('Presque des DIEUX.','c'))
-say('a1_1',10.03,10.79,9.80,('Et les faibles ?','n')); say('a1_1',11.69,12.32,11.10,('Les faibles…','d')); say('a1_1',13.0,13.71,12.20,('on les oublie.','d'))
-say('a2_c1',.08,1.48,13.50,("Moi, c'est ELIAS.",'v')); say('a2_c1',1.80,3.02,15.15,('Et mon pouvoir à moi…','n')); say('a2_c1',3.62,4.42,16.75,('il est NUL !','c'))
-say('a2_c1',5.0,5.72,17.95,('Je guéris.','v')); say('a2_c1',6.45,6.96,19.20,("C'est tout.",'n')); say('a2_c1',7.88,8.70,20.50,('Mais la douleur…','d')); say('a2_c1',9.25,11.52,22.05,('elle, je la sens','n',.62),('EN ENTIER !','c'))
-say('d1_1',.05,1.51,24.58,('Alors, le cafard ?','p'),speed=.88); say('d1_1',2.0,2.80,26.90,('On recommence ?','p'),speed=.92)
-say('m1_2',.08,1.86,28.10,('VAS-Y !','c',.45),('LÂCHE-TOI !','c')); say('m1_2',2.12,3.06,29.88,('De toute façon,','e')); say('m1_2',3.30,4.44,30.85,('demain','e',.32),('il a PLUS RIEN !','c')); say('m1_2',4.64,5.62,32.05,('HA HA HA !','c',.66))
-say('a3_c3',.54,1.39,33.35,('Ils sont CINQ.','c')); say('a3_c3',2.09,3.37,34.48,('Et ils ont compris un truc.','n'))
-say('a3_c3',3.65,4.24,37.25,('Sur moi…','d')); say('a3_c3',4.74,6.07,38.30,('ça laisse pas','n',.50),('de CICATRICE.','v')); say('a3_c3',6.62,7.80,40.05,("Alors ils s'arrêtent",'n',.62),('JAMAIS !','c'))
-say('l1_1',.05,.73,42.95,('Elias ?','e'),speed=.9); say('l1_1',1.47,2.82,44.50,("T'es rentré tard,",'e',.62),('mon cœur !','e'),speed=.9); say('l1_1',3.73,4.05,46.75,('Attends…','e')); say('l1_1',4.57,5.55,47.55,("C'est quoi, ce SANG ?",'e'),speed=.92)
-say('e1_c2',.38,1.15,48.95,("C'est rien, maman.",'e'),speed=.9); say('e1_c2',1.64,2.43,50.02,('Je suis tombé.','e'))
-say('e2_c3',.63,1.15,51.20,('Un jour,','e')); say('e2_c3',1.43,2.37,51.95,('je serai CHASSEUR.','v'),speed=.88); say('e2_c3',2.69,3.21,53.38,('Et toi…','e')); say('e2_c3',3.79,5.41,54.05,("t'auras plus jamais",'e',.50),('besoin de travailler.','e'),speed=.86); say('e2_c3',6.38,7.16,56.48,('Je te le promets.','v'))
-say('l2_c4',.29,1.54,57.95,('Reste en vie,','e',.58),('Elias.','e'),speed=.86); say('l2_c4',1.88,3.39,60.02,("C'est tout ce que",'e',.52),('je te demande.','e'),speed=.86)
-say('d2_c3',.52,2.16,66.10,('Tu guéris de tout,','p',.60),("c'est ça ?",'p')); say('d2_c3',2.82,4.26,67.95,('On va voir','p',.40),('si tu guéris…','p'),speed=.86); say('d2_c3',4.65,5.18,70.12,('DE ÇA !','p'),gain=1.6,room='hall')
-say('e3_k3',.13,.51,71.70,('Non…','e')); say('e3_k3',.80,1.35,72.25,('pas elle.','e')); say('e3_k3',1.65,2.20,73.05,('PAS ELLE !','c')); say('e3_k3',2.43,2.94,74.0,('Maman !','c')); say('e3_k3',3.16,3.82,74.66,('MAMAN !!','c'),gain=1.6,room='hall',speed=.86)
-say('l3_c3',.93,1.54,75.92,('Elias…','e')); say('l3_c3',2.02,3.76,76.92,('Ferme les yeux,','e',.58),('mon cœur.','e'))
-say('d3_c4',.29,.67,95.25,("C'est…",'e')); say('d3_c4',1.05,2.04,95.95,("C'est QUOI, ce truc ?!",'c'),speed=.9)
-say('a4_c2',.37,1.34,101.35,('Les médecins ont dit :','d')); say('a4_c2',1.73,3.46,102.68,('elle ne se réveillera','n',.53),('peut-être JAMAIS.','c')); say('a4_c2',4.13,4.97,104.90,('La police a dit :','D')); say('a4_c2',5.24,6.31,106.0,("c'était un ACCIDENT !",'H'))
-say('a5_c2',.46,.94,107.50,('Et moi ?','d')); say('a5_c2',1.68,2.42,108.35,("J'ai rien dit.",'n')); say('a5_c2',3.11,4.09,109.70,("J'ai juste COMPTÉ.",'c'))
-for (a,b),z,n in zip(((.56,.84),(1.20,1.59),(1.99,2.37),(2.67,3.02),(3.24,3.65)),(111.0,112.05,113.1,114.15,115.25),('UN.','DEUX.','TROIS.','QUATRE.','CINQ !')): say('e4_g1',a,b,z+.10,(n,'c'),room='hall',gain=1.5)
+# voix v3 : Elias = voix 2 du casting, jeu naturel (voix/gen4.py)
+say('a1',.05,2.27,.02,('À VALCENDRE,','H',.34),('tout le monde naît','h',.70),('avec un pouvoir.','h'))
+say('a1',2.64,4.02,3.95,('Les plus forts','n',.40),('deviennent CHASSEURS.','c'))
+say('a1',4.24,4.82,6.25,('Des héros.','n'),gain=1.5); say('a1',5.34,6.17,7.20,('Presque des DIEUX.','c'))
+say('a1',6.59,7.28,9.75,('Et les faibles ?','n')); say('a1',7.59,8.24,10.85,('Les faibles…','d')); say('a1',8.36,8.98,11.85,('on les oublie.','d'))
+say('a1',9.30,10.35,13.45,("Moi, c'est ELIAS.",'v')); say('a1',10.55,11.53,14.95,('Et mon pouvoir à moi…','n')); say('a1',11.64,12.30,16.50,('il est NUL.','c'))
+say('a1',12.59,13.23,17.90,('Je guéris.','v'),gain=1.35); say('a1',13.33,13.85,19.05,("C'est tout.",'n'),gain=1.75)
+say('a2b',0,.86,20.50,('Mais la douleur…','d'),gain=1.5); say('a2b',1.03,1.58,21.98,('elle,','n'),gain=1.45); say('a2b',1.86,2.69,22.60,('je la sens','n'),gain=1.45); say('a2b',2.78,3.60,23.42,('EN ENTIER.','c'),gain=1.5)
+say('d1',0,1.47,24.58,('Alors, le cafard ?','p')); say('d1',1.77,2.54,26.75,('On recommence ?','p'),speed=.92)
+say('m1',0,.80,28.10,('VAS-Y !','c',.38),('LÂCHE-TOI !','c'),speed=.85); say('m1',1.0,1.51,29.70,('De toute façon,','e'),speed=.9); say('m1',1.51,2.43,30.75,('demain','e',.30),('il a PLUS RIEN !','c'),speed=.9); say('m1',2.49,3.0,32.02,('HA HA HA !','c'),speed=.9)
+say('a3',0,.72,33.30,('Ils sont CINQ.','c'),gain=1.35); say('a3',1.04,2.05,34.45,('Et ils ont compris un truc.','n'))
+say('a3',2.26,2.78,37.25,('Sur moi…','d'),gain=1.7); say('a3',2.78,4.05,38.10,('ça laisse pas','n',.48),('de CICATRICE.','v'),gain=1.75); say('a3',4.38,5.43,39.95,("Alors ils s'arrêtent",'n',.62),('JAMAIS.','c'))
+say('l1',0,.67,42.95,('Elias ?','e')); say('l1',1.68,2.78,44.50,("T'es rentré tard,",'e',.62),('mon cœur.','e'),speed=.85); say('l1',2.78,3.24,46.70,('Attends…','e'),speed=.9); say('l1',3.55,4.32,47.55,("C'est quoi, ce SANG ?",'e'),speed=.85)
+say('e1',0,.92,48.95,("C'est rien, maman.",'e')); say('e1',1.29,2.28,50.0,('Je suis tombé.','e'),gain=1.55)
+say('e2',0,1.54,51.20,('Un jour,','e',.25),('je serai CHASSEUR.','v'),speed=.92); say('e2',1.83,2.29,53.38,('Et toi…','e'),gain=1.8); say('e2',2.65,4.28,54.05,("t'auras plus jamais",'e',.38),('besoin de travailler.','e'),speed=.9,gain=1.5); say('e2',4.54,5.40,56.35,('Je te le promets.','v'),gain=1.45)
+say('l2',0,1.26,57.95,('Reste en vie,','e',.50),('Elias.','e')); say('l2',2.02,3.15,60.0,("C'est tout ce que",'e',.50),('je te demande.','e'))
+say('d2',0,1.60,66.10,('Tu guéris de tout,','p',.60),("c'est ça ?",'p')); say('d2',2.17,3.41,68.05,('On va voir','p',.40),('si tu guéris…','p')); say('d2',3.41,3.90,69.95,('DE ÇA.','p'),gain=1.4,room='hall')
+say('e3',0,.41,71.70,('Non…','e')); say('e3',.72,1.20,72.25,('pas elle.','e')); say('e3',1.45,1.93,73.05,('PAS ELLE !','c')); say('e3',1.96,2.42,74.0,('Maman !','c')); say('e3',2.47,3.04,74.66,('MAMAN !!','c'),gain=1.5,room='hall',speed=.8)
+say('l3',0,.68,75.92,('Elias…','e')); say('l3',1.37,2.45,76.95,('Ferme les yeux,','e',.55),('mon cœur.','e'),speed=.85)
+say('d3',.23,2.10,95.25,("C'est…",'e',.37),("C'est QUOI, ce truc ?!",'c'))
+say('a4',0,1.04,101.35,('Les médecins ont dit :','d')); say('a4',1.26,3.42,102.60,('elle ne se réveillera','n',.50),('peut-être JAMAIS.','c'),gain=1.45); say('a4',3.66,4.59,105.0,('La police a dit :','D'),gain=1.4); say('a4',4.68,5.78,106.0,("c'était un ACCIDENT.",'H'),gain=1.5)
+say('a5',0,.46,107.45,('Et moi ?','d'),gain=1.95); say('a5',.94,1.68,108.35,("J'ai rien dit.",'n'),gain=1.5); say('a5',2.40,3.56,109.60,("J'ai juste COMPTÉ.",'c'),gain=1.5)
+for (a,b),z,n in zip(((0.01, 0.33), (1.03, 1.45), (2.11, 2.46), (3.31, 3.7), (4.27, 4.73)),(111.0,112.05,113.1,114.15,115.25),('UN.','DEUX.','TROIS.','QUATRE.','CINQ.')): say('e4',a,b,z+.08,(n,'c'),room='hall',gain=1.6)
 T.sort()
 for a,b in zip(T,T[1:]): a[1]=min(a[1],b[0])
 CUTS=(9.55,13.35,17.7,20.45,24.35,28,32.7,35.95,37,41.45,44.35,47.65,50.75,53.3,55.1,57.35,60.8,62.15,66,68.05,70.45,72.8,75.55,78.83,95.05,97.55,101.25,104,107.25,111,112.05,113.1,114.15,115.25,116.55)
@@ -36,23 +37,23 @@ for a in T:  # un mot ne deborde pas sur le plan suivant
     for c in CUTS:
         if c-.02<a[1]<c+.32 and a[0]<c-.3: a[1]=c
 json.dump(V,open(D+'/voix/voix.json','w')); json.dump(T,open(D+'/film/soustitres.json','w'),ensure_ascii=False)
-F=[]; fx=lambda do,at,g,**o:F.append(dict(do=do,at=round(at,3),gain=g,**o)); son=lambda f,at,g,**o:F.append(dict(file=f'son/{f}.wav',at=round(at,3),gain=g,**o))
+F=[dict(file='son/musique.flac',at=0,gain=.55)]; fx=lambda do,at,g,**o:F.append(dict(do=do,at=round(at,3),gain=g,**o)); son=lambda f,at,g,**o:F.append(dict(file=f'son/{f}.wav',at=round(at,3),gain=g,**o))
 # --- 0-13 : plongee dans la ville, la bete, le chasseur
 son('pluie',0,.30,len=20.4); son('ville',0,.42,len=20.4); son('fracture',0,.20,len=6); fx('whoosh',.05,.30,len=2.2); fx('whoosh',1.5,.26,len=1.6); fx('whoosh',2.8,.35,len=1.1); fx('sparkle',2.9,.05,len=1.0)
-son('bete',4.35,.36,len=4.0); fx('rumble',4.3,.35,len=3.6); fx('step',4.6,.3); fx('step',5.0,.3); fx('step',5.4,.3); fx('ring',5.0,.10,len=1.6,freq=1480,echo=.5); fx('cloth',5.6,.25)
-fx('boom',5.90,.55,len=1.2); fx('crack',5.92,.35); fx('whoosh',5.92,.65,len=.9); fx('ring',6.6,.10,len=1.4,freq=1760); fx('heart',7.35,.5,dry=True); fx('heart',7.95,.5,dry=True); fx('riser',7.4,.22,len=1.12)
+son('bete',4.35,.30,len=4.0); fx('rumble',4.3,.35,len=3.6); fx('step',4.6,.3); fx('step',5.0,.3); fx('step',5.4,.3); fx('ring',5.0,.10,len=1.6,freq=1480,echo=.5); fx('cloth',5.6,.25)
+fx('boom',5.90,.50,len=.5); fx('crack',5.92,.35); fx('whoosh',5.92,.65,len=.9); fx('ring',6.6,.10,len=1.4,freq=1760); fx('heart',7.35,.5,dry=True); fx('heart',7.95,.5,dry=True); fx('riser',7.4,.22,len=1.12)
 son('choc',H1,.85,len=4.5); fx('hit',H1,1.0); fx('crash',H1,.6,len=2.2); fx('glass',H1+.03,.30); fx('ring',H1,.22,len=2.0,freq=880); son('bete',H1+.12,.50,len=2.4,pan=.2)
 for k in range(5): fx('crash',9.75+.55*k,.045,len=.9,pan=.5*(-1)**k)     # la foule qui applaudit, loin
 son('neon',9.5,.10,len=8.2); fx('step',11.0,.10,pan=-.4); fx('step',11.45,.10,pan=-.3); fx('step',12.1,.10,pan=.4)
 # --- 13-24 : Elias, la main, le toit
-son('orange',14.3,.10); fx('heart',16.9,.28,dry=True); son('guerison',17.85,.62); fx('sparkle',18.1,.10,len=1.6); fx('ring',19.9,.07,len=1.4,freq=1318,echo=.5)
+son('orange',14.3,.10); fx('heart',16.9,.28,dry=True); son('guerison',17.85,.38); fx('sparkle',18.1,.10,len=1.6); fx('ring',19.9,.07,len=1.4,freq=1318,echo=.5)
 fx('wind',20.4,.22,len=21); fx('whoosh',20.75,.6,len=.75); fx('hit',21.50,.85); fx('boom',21.50,.85,len=1.6); fx('crash',21.50,.55,len=1.3); fx('ring',21.52,.30,len=1.3,freq=410); fx('ring',21.55,.18,len=1.0,freq=655,pan=.3); fx('glass',21.55,.10); fx('cloth',21.6,.4); fx('step',22.0,.35)
 fx('step',24.6,.28); fx('step',25.3,.30); fx('step',26.0,.28); fx('cloth',25.9,.18)
 # --- 28-37 : la bande, la gravite, l'os
 fx('fire',28.05,.25,len=1.2); fx('cloth',28.4,.3); fx('tick',30.7,.10); fx('cloth',31.6,.12)
 son('gravite_prise',32.72,.70); son('gravite',32.9,.75,len=3.1); fx('crack',33.4,.10,pan=.4); fx('crack',34.3,.12,pan=-.4); son('aspire',34.35,.45,len=1.6); fx('riser',34.8,.22,len=1.14)
 son('os_casse',H2,1.15); fx('boom',H2,.95,len=2.0); fx('hit',H2,.9); fx('ring',H2+.02,.12,len=1.2,freq=2217); son('acouphene',H2+.1,.12,len=1.8); fx('hit',36.52,.5); fx('boom',36.52,.6,len=1.4); fx('crash',36.52,.3,len=1.0)
-son('guerison',37.05,.95); son('os1',37.5,.30); fx('sparkle',37.3,.14,len=2.0); fx('ring',38.5,.10,len=1.8,freq=880,echo=.5)
+son('guerison',37.05,.55); son('os1',37.5,.30); fx('sparkle',37.3,.14,len=2.0); fx('ring',38.5,.10,len=1.8,freq=880,echo=.5)
 fx('whoosh',38.7,.30,len=1.6); son('pluie',39.6,.32,len=2.6); fx('rumble',39.2,.22,len=2.2)
 # --- 41-62 : la vitre, la cuisine
 son('pluie',41.45,.30,len=1.5); fx('whoosh',41.5,.35,len=1.4); fx('glass',42.72,.06); son('pluie_vitre',42.6,.30,len=13.9); son('pluie_vitre',55.6,.30,len=5.5); son('tendre',42.7,.62,len=19.6)
@@ -85,5 +86,5 @@ fx('fire',111,.18,len=6); son('aspire',115.25,.45,len=1.3); fx('hit',116.55,.7);
 son('choc',TT,1.05,len=4.2); fx('hit',TT,.9); fx('crash',TT,.5,len=2.0); son('fracture',TT,.40,len=4.2); son('os_casse',TT+1.22,.55); fx('sparkle',TT+1.3,.12,len=1.0)
 for k in range(7): fx('tick',TT+1.8+.09*k,.16,pan=.35-.11*k)
 fx('whoosh',TT+2.6,.40,len=1.6)
-json.dump(dict(length=FIN,voices=[{k:v for k,v in q.items() if k not in('who','len','env')} for q in V],fx=F,slow=[[7.0,H1-.02],[34.9,H2-.02]],duck=2.4,music=dict(gain=.85,hits=[H1,H2,H4,TT],mute=[[37.3,64.3],[H3-.02,86.9],[97.6,110.9]])),open(D+'/sound.json','w'),ensure_ascii=False,indent=0)
+json.dump(dict(length=FIN,voices=[{k:v for k,v in q.items() if k not in('who','len','env')} for q in V],fx=F,slow=[[7.0,H1-.02],[34.9,H2-.02]],duck=1.5,music=dict(hits=[H1,H2,H4,TT],cuts=[dict(at=0,len=FIN,gain=1,**{'from':0})],file='son/morceau_cale.wav',gain=.5)),open(D+'/sound.json','w'),ensure_ascii=False,indent=0)
 print(len(V),'voix',len(T),'sous-titres',len(F),'bruits'); bad=[(a['at']+a['len'],b['at'],a['file'][-8:]) for a,b in zip(V,V[1:]) if a['at']+a['len']>b['at']+.02]; print('chevauchements',bad); print('parole',round(sum(v['len'] for v in V)/FIN*100),'%')

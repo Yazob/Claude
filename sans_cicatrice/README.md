@@ -38,3 +38,8 @@ Descente progressive, jamais invincible, chaque victoire a un prix, une fin d'é
 3. `son/sons.py` : bruitages fabriqués pour la série.
 4. `film/lance.py DOSSIER 3` : rendu avec reprise automatique ; `film/post.py video` : étalonnage, sous-titres, titre.
 5. `final.sh` : assemble les deux versions, avec et sans la chanson (la chanson n'est pas fournie : il faut le droit de l'utiliser).
+
+## Voix et musique de l'épisode 1 (version 3)
+- Elias : voix 2 du casting (`voix/casting/voix_2.wav`), jouée avec VoxCPM2 (`voix/gen4.py`), prises retenues dans `voix/choix3/`.
+- Dorian : timbre tiré d'une voix de CML-TTS (kyutai/tts-voices, licence CC-BY 4.0, à créditer).
+- `son/musique.py` : musique composée (tension, piano). `son/morceau.py` : cale le morceau du skill sur les grands coups (fichier jamais publié dans le dépôt).

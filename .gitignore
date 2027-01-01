@@ -14,3 +14,5 @@ sans_cicatrice/**/__pycache__/
 sans_cicatrice/son/*.wav
 sans_cicatrice/episodes/
 sans_cicatrice/voix/brut3/
+sans_cicatrice/voix/brut4/
+sans_cicatrice/son/morceau_cale.wav
