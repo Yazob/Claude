@@ -2,504 +2,517 @@
 "length": 121.5,
 "voices": [
 {
-"file": "voix/choix/a0.wav",
-"from": 0,
-"to": 2.98,
+"file": "voix/choix2/a1_1.wav",
+"from": 0.05,
+"to": 3.0,
 "at": 0.02,
 "room": "small",
-"gain": 1.45
+"gain": 1.5
 },
 {
-"file": "voix/choix/a0.wav",
-"from": 3.52,
-"to": 5.62,
+"file": "voix/choix2/a1_1.wav",
+"from": 3.76,
+"to": 5.39,
 "at": 4.1,
 "room": "small",
-"gain": 1.6
+"gain": 1.75
 },
 {
-"file": "voix/choix/a1_4.wav",
-"from": 5.54,
-"to": 6.14,
-"at": 6.42,
+"file": "voix/choix2/a1_1.wav",
+"from": 6.33,
+"to": 7.17,
+"at": 6.38,
 "room": "small",
-"gain": 1.35
+"gain": 1.5
 },
 {
-"file": "voix/choix/a1_4.wav",
-"from": 7.0,
-"to": 7.86,
-"at": 7.3,
+"file": "voix/choix2/a1_1.wav",
+"from": 8.24,
+"to": 9.28,
+"at": 7.32,
 "room": "small",
-"gain": 1.4
+"gain": 1.5
 },
 {
-"file": "voix/choix/a1_4.wav",
-"from": 8.82,
-"to": 9.72,
+"file": "voix/choix2/a1_1.wav",
+"from": 10.03,
+"to": 10.79,
 "at": 9.8,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a1_4.wav",
-"from": 10.46,
-"to": 11.12,
-"at": 11.15,
+"file": "voix/choix2/a1_1.wav",
+"from": 11.69,
+"to": 12.32,
+"at": 11.1,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a1_4.wav",
-"from": 11.7,
-"to": 12.7,
-"at": 12.25,
+"file": "voix/choix2/a1_1.wav",
+"from": 13.0,
+"to": 13.71,
+"at": 12.2,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 0,
-"to": 1.4,
+"file": "voix/choix2/a2_c1.wav",
+"from": 0.08,
+"to": 1.48,
 "at": 13.5,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 2.12,
-"to": 3.48,
+"file": "voix/choix2/a2_c1.wav",
+"from": 1.8,
+"to": 3.02,
 "at": 15.15,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 4.14,
-"to": 4.96,
+"file": "voix/choix2/a2_c1.wav",
+"from": 3.62,
+"to": 4.42,
 "at": 16.75,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 5.6,
-"to": 6.46,
+"file": "voix/choix2/a2_c1.wav",
+"from": 5.0,
+"to": 5.72,
 "at": 17.95,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 7.08,
-"to": 7.7,
-"at": 19.25,
+"file": "voix/choix2/a2_c1.wav",
+"from": 6.45,
+"to": 6.96,
+"at": 19.2,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 8.36,
-"to": 9.28,
+"file": "voix/choix2/a2_c1.wav",
+"from": 7.88,
+"to": 8.7,
 "at": 20.5,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a2_2.wav",
-"from": 9.9,
-"to": 11.5,
-"at": 22.3,
+"file": "voix/choix2/a2_c1.wav",
+"from": 9.25,
+"to": 11.52,
+"at": 22.05,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/d1_1.wav",
-"from": 0.56,
-"to": 2.66,
-"at": 24.55,
+"file": "voix/choix2/d1_1.wav",
+"from": 0.05,
+"to": 1.51,
+"at": 24.58,
 "room": "small",
-"gain": 1.12
+"gain": 1.45,
+"speed": 0.88
 },
 {
-"file": "voix/choix/d1_1.wav",
-"from": 3.62,
-"to": 4.54,
+"file": "voix/choix2/d1_1.wav",
+"from": 2.0,
+"to": 2.8,
 "at": 26.9,
 "room": "small",
-"gain": 1.12
+"gain": 1.45,
+"speed": 0.92
 },
 {
-"file": "voix/choix/m1_2.wav",
+"file": "voix/choix2/m1_2.wav",
 "from": 0.08,
 "to": 1.86,
 "at": 28.1,
 "room": "hall",
-"gain": 0.95,
+"gain": 1.1,
 "pitch": 0.8
 },
 {
-"file": "voix/choix/m1_2.wav",
+"file": "voix/choix2/m1_2.wav",
 "from": 2.12,
 "to": 3.06,
 "at": 29.88,
 "room": "hall",
-"gain": 0.95,
+"gain": 1.1,
 "pitch": 0.8
 },
 {
-"file": "voix/choix/m1_2.wav",
+"file": "voix/choix2/m1_2.wav",
 "from": 3.3,
 "to": 4.44,
 "at": 30.85,
 "room": "hall",
-"gain": 0.95,
+"gain": 1.1,
 "pitch": 0.8
 },
 {
-"file": "voix/choix/m1_2.wav",
+"file": "voix/choix2/m1_2.wav",
 "from": 4.64,
 "to": 5.62,
 "at": 32.05,
 "room": "hall",
-"gain": 0.95,
+"gain": 1.1,
 "pitch": 0.8
 },
 {
-"file": "voix/choix/a3_2.wav",
-"from": 0,
-"to": 1.02,
+"file": "voix/choix2/a3_c3.wav",
+"from": 0.54,
+"to": 1.39,
 "at": 33.35,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a3_2.wav",
-"from": 1.62,
-"to": 3.0,
-"at": 34.52,
+"file": "voix/choix2/a3_c3.wav",
+"from": 2.09,
+"to": 3.37,
+"at": 34.48,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a3_3.wav",
-"from": 3.5,
-"to": 4.46,
+"file": "voix/choix2/a3_c3.wav",
+"from": 3.65,
+"to": 4.24,
 "at": 37.25,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a3_3.wav",
-"from": 5.26,
-"to": 6.76,
-"at": 38.4,
+"file": "voix/choix2/a3_c3.wav",
+"from": 4.74,
+"to": 6.07,
+"at": 38.3,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a3_2.wav",
-"from": 7.42,
-"to": 8.6,
-"at": 40.1,
+"file": "voix/choix2/a3_c3.wav",
+"from": 6.62,
+"to": 7.8,
+"at": 40.05,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/l1_1.wav",
-"from": 0,
-"to": 0.94,
+"file": "voix/choix2/l1_1.wav",
+"from": 0.05,
+"to": 0.73,
 "at": 42.95,
 "room": "small",
-"gain": 1.0
+"gain": 1.3,
+"speed": 0.9
 },
 {
-"file": "voix/choix/l1_1.wav",
-"from": 2.26,
-"to": 3.96,
+"file": "voix/choix2/l1_1.wav",
+"from": 1.47,
+"to": 2.82,
 "at": 44.5,
 "room": "small",
-"gain": 1.0
+"gain": 1.3,
+"speed": 0.9
 },
 {
-"file": "voix/choix/l1_1.wav",
-"from": 4.7,
-"to": 5.2,
+"file": "voix/choix2/l1_1.wav",
+"from": 3.73,
+"to": 4.05,
 "at": 46.75,
 "room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/l1_1.wav",
-"from": 5.78,
-"to": 6.96,
-"at": 47.55,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e1_2.wav",
-"from": 0,
-"to": 1.0,
-"at": 48.95,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e1_2.wav",
-"from": 1.58,
-"to": 2.36,
-"at": 50.02,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e2_2.wav",
-"from": 0,
-"to": 0.62,
-"at": 51.2,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e2_2.wav",
-"from": 0.66,
-"to": 1.92,
-"at": 51.95,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e2_2.wav",
-"from": 2.64,
-"to": 3.24,
-"at": 53.38,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e2_2.wav",
-"from": 3.72,
-"to": 5.92,
-"at": 54.05,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/e2_2.wav",
-"from": 6.56,
-"to": 7.38,
-"at": 56.48,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/l2_1.wav",
-"from": 0.06,
-"to": 2.1,
-"at": 57.85,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/l2_1.wav",
-"from": 2.42,
-"to": 4.46,
-"at": 60.02,
-"room": "small",
-"gain": 1.0
-},
-{
-"file": "voix/choix/d2_2.wav",
-"from": 0,
-"to": 1.62,
-"at": 66.1,
-"room": "small",
-"gain": 1.12
-},
-{
-"file": "voix/choix/d2_2.wav",
-"from": 2.16,
-"to": 4.06,
-"at": 67.95,
-"room": "small",
-"gain": 1.12
-},
-{
-"file": "voix/choix/d2_2.wav",
-"from": 4.82,
-"to": 5.56,
-"at": 70.12,
-"room": "hall",
 "gain": 1.3
 },
 {
-"file": "voix/choix/e3_2.wav",
-"from": 0,
-"to": 0.34,
+"file": "voix/choix2/l1_1.wav",
+"from": 4.57,
+"to": 5.55,
+"at": 47.55,
+"room": "small",
+"gain": 1.3,
+"speed": 0.92
+},
+{
+"file": "voix/choix2/e1_c2.wav",
+"from": 0.38,
+"to": 1.15,
+"at": 48.95,
+"room": "small",
+"gain": 1.35,
+"speed": 0.9
+},
+{
+"file": "voix/choix2/e1_c2.wav",
+"from": 1.64,
+"to": 2.43,
+"at": 50.02,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix2/e2_c3.wav",
+"from": 0.63,
+"to": 1.15,
+"at": 51.2,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix2/e2_c3.wav",
+"from": 1.43,
+"to": 2.37,
+"at": 51.95,
+"room": "small",
+"gain": 1.35,
+"speed": 0.88
+},
+{
+"file": "voix/choix2/e2_c3.wav",
+"from": 2.69,
+"to": 3.21,
+"at": 53.38,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix2/e2_c3.wav",
+"from": 3.79,
+"to": 5.41,
+"at": 54.05,
+"room": "small",
+"gain": 1.35,
+"speed": 0.86
+},
+{
+"file": "voix/choix2/e2_c3.wav",
+"from": 6.38,
+"to": 7.16,
+"at": 56.48,
+"room": "small",
+"gain": 1.35
+},
+{
+"file": "voix/choix2/l2_c4.wav",
+"from": 0.29,
+"to": 1.54,
+"at": 57.95,
+"room": "small",
+"gain": 1.3,
+"speed": 0.86
+},
+{
+"file": "voix/choix2/l2_c4.wav",
+"from": 1.88,
+"to": 3.39,
+"at": 60.02,
+"room": "small",
+"gain": 1.3,
+"speed": 0.86
+},
+{
+"file": "voix/choix2/d2_c3.wav",
+"from": 0.52,
+"to": 2.16,
+"at": 66.1,
+"room": "small",
+"gain": 1.45
+},
+{
+"file": "voix/choix2/d2_c3.wav",
+"from": 2.82,
+"to": 4.26,
+"at": 67.95,
+"room": "small",
+"gain": 1.45,
+"speed": 0.86
+},
+{
+"file": "voix/choix2/d2_c3.wav",
+"from": 4.65,
+"to": 5.18,
+"at": 70.12,
+"room": "hall",
+"gain": 1.6
+},
+{
+"file": "voix/choix2/e3_k3.wav",
+"from": 0.13,
+"to": 0.51,
 "at": 71.7,
 "room": "small",
-"gain": 1.0
+"gain": 1.35
 },
 {
-"file": "voix/choix/e3_2.wav",
-"from": 0.9,
-"to": 1.4,
+"file": "voix/choix2/e3_k3.wav",
+"from": 0.8,
+"to": 1.35,
 "at": 72.25,
 "room": "small",
-"gain": 1.0
+"gain": 1.35
 },
 {
-"file": "voix/choix/e3_2.wav",
-"from": 1.88,
-"to": 2.56,
+"file": "voix/choix2/e3_k3.wav",
+"from": 1.65,
+"to": 2.2,
 "at": 73.05,
 "room": "small",
-"gain": 1.0
+"gain": 1.35
 },
 {
-"file": "voix/choix/e3_2.wav",
-"from": 2.74,
-"to": 3.34,
+"file": "voix/choix2/e3_k3.wav",
+"from": 2.43,
+"to": 2.94,
 "at": 74.0,
 "room": "small",
-"gain": 1.0
+"gain": 1.35
 },
 {
-"file": "voix/choix/e3_2.wav",
-"from": 3.36,
-"to": 4.2,
+"file": "voix/choix2/e3_k3.wav",
+"from": 3.16,
+"to": 3.82,
 "at": 74.66,
 "room": "hall",
-"gain": 1.25
+"gain": 1.6,
+"speed": 0.86
 },
 {
-"file": "voix/choix/l3_1.wav",
-"from": 0.04,
-"to": 0.88,
+"file": "voix/choix2/l3_c3.wav",
+"from": 0.93,
+"to": 1.54,
 "at": 75.92,
 "room": "small",
-"gain": 1.0
+"gain": 1.3
 },
 {
-"file": "voix/choix/l3_1.wav",
-"from": 1.82,
-"to": 3.18,
-"at": 76.95,
+"file": "voix/choix2/l3_c3.wav",
+"from": 2.02,
+"to": 3.76,
+"at": 76.92,
 "room": "small",
-"gain": 1.0
+"gain": 1.3
 },
 {
-"file": "voix/choix/d3_2.wav",
-"from": 0,
-"to": 0.44,
+"file": "voix/choix2/d3_c4.wav",
+"from": 0.29,
+"to": 0.67,
 "at": 95.25,
 "room": "small",
-"gain": 1.12
+"gain": 1.45
 },
 {
-"file": "voix/choix/d3_2.wav",
-"from": 0.98,
-"to": 2.1,
+"file": "voix/choix2/d3_c4.wav",
+"from": 1.05,
+"to": 2.04,
 "at": 95.95,
 "room": "small",
-"gain": 1.12
+"gain": 1.45,
+"speed": 0.9
 },
 {
-"file": "voix/choix/a4.wav",
-"from": 0,
-"to": 1.12,
+"file": "voix/choix2/a4_c2.wav",
+"from": 0.37,
+"to": 1.34,
 "at": 101.35,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a4.wav",
-"from": 1.8,
-"to": 3.52,
-"at": 102.72,
+"file": "voix/choix2/a4_c2.wav",
+"from": 1.73,
+"to": 3.46,
+"at": 102.68,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a4.wav",
-"from": 4.2,
-"to": 5.22,
-"at": 104.95,
+"file": "voix/choix2/a4_c2.wav",
+"from": 4.13,
+"to": 4.97,
+"at": 104.9,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a4.wav",
-"from": 5.66,
-"to": 6.86,
-"at": 106.02,
+"file": "voix/choix2/a4_c2.wav",
+"from": 5.24,
+"to": 6.31,
+"at": 106.0,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a5_3.wav",
-"from": 0,
-"to": 0.48,
+"file": "voix/choix2/a5_c2.wav",
+"from": 0.46,
+"to": 0.94,
 "at": 107.5,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a5_3.wav",
-"from": 1.5,
-"to": 2.28,
-"at": 108.2,
+"file": "voix/choix2/a5_c2.wav",
+"from": 1.68,
+"to": 2.42,
+"at": 108.35,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/a5_3.wav",
-"from": 3.12,
-"to": 4.2,
+"file": "voix/choix2/a5_c2.wav",
+"from": 3.11,
+"to": 4.09,
 "at": 109.7,
 "room": "small",
-"gain": 1.12
+"gain": 1.5
 },
 {
-"file": "voix/choix/e4_2.wav",
-"from": 0,
-"to": 0.44,
+"file": "voix/choix2/e4_g1.wav",
+"from": 0.56,
+"to": 0.84,
 "at": 111.1,
 "room": "hall",
-"gain": 1.2
+"gain": 1.5
 },
 {
-"file": "voix/choix/e4_2.wav",
-"from": 1.42,
-"to": 1.98,
+"file": "voix/choix2/e4_g1.wav",
+"from": 1.2,
+"to": 1.59,
 "at": 112.14999999999999,
 "room": "hall",
-"gain": 1.2
+"gain": 1.5
 },
 {
-"file": "voix/choix/e4_2.wav",
-"from": 2.72,
-"to": 3.42,
+"file": "voix/choix2/e4_g1.wav",
+"from": 1.99,
+"to": 2.37,
 "at": 113.19999999999999,
 "room": "hall",
-"gain": 1.2
+"gain": 1.5
 },
 {
-"file": "voix/choix/e4_2.wav",
-"from": 4.16,
-"to": 4.82,
+"file": "voix/choix2/e4_g1.wav",
+"from": 2.67,
+"to": 3.02,
 "at": 114.25,
 "room": "hall",
-"gain": 1.2
+"gain": 1.5
 },
 {
-"file": "voix/choix/e4_2.wav",
-"from": 5.46,
-"to": 6.22,
+"file": "voix/choix2/e4_g1.wav",
+"from": 3.24,
+"to": 3.65,
 "at": 115.35,
 "room": "hall",
-"gain": 1.2
+"gain": 1.5
 }
 ],
 "fx": [

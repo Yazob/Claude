@@ -13,3 +13,4 @@ sans_cicatrice/voix/mots.json
 sans_cicatrice/**/__pycache__/
 sans_cicatrice/son/*.wav
 sans_cicatrice/episodes/
+sans_cicatrice/voix/brut3/

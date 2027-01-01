@@ -1,34 +1,34 @@
 # une seule table pour tout : voix (morceaux et instants), sous-titres, bruitages -> voix/voix.json, film/soustitres.json, sound.json
 import json,numpy as np,librosa,os
 D=os.path.dirname(os.path.abspath(__file__)); V=[]; T=[]; H1,H2,H3,H4,TT,FIN=8.55,35.95,78.95,91.5,117.25,121.5
-P=dict(a=dict(room='small',gain=1.12),e=dict(room='small',gain=1.0),l=dict(room='small',gain=1.0),d=dict(room='small',gain=1.12),m=dict(room='hall',gain=.95,pitch=.80))
+P=dict(a=dict(room='small',gain=1.5),e=dict(room='small',gain=1.35),l=dict(room='small',gain=1.3),d=dict(room='small',gain=1.45),m=dict(room='hall',gain=1.1,pitch=.80))
 def say(f,a,b,at,*caps,**o):
     """morceau a-b du fichier f place a l'instant at ; caps = (mots, style, fraction de fin)"""
-    w=f[0]; p={**P[w],**o}; k=p.get('speed',1); L=(b-a)/k; y,sr=librosa.load(f'{D}/voix/choix/{f}.wav',sr=16000); y=y[int(a*sr):int(b*sr)]; h=int(sr/50*k); e=np.array([np.sqrt((y[i:i+h]**2).mean()) if len(y[i:i+h]) else 0 for i in range(0,len(y),h)]); e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid'); e=np.clip((e/np.percentile(e,92)-.10)*1.15,0,1)**.75
-    V.append(dict(file=f'voix/choix/{f}.wav',**{'from':max(0,a),'to':b,'at':at},who=w,len=round(L,3),env=[round(float(q),2) for q in e],**p)); q=at
+    w=f[0]; p={**P[w],**o}; k=p.get('speed',1); L=(b-a)/k; y,sr=librosa.load(f'{D}/voix/choix2/{f}.wav',sr=16000); y=y[int(a*sr):int(b*sr)]; h=int(sr/50*k); e=np.array([np.sqrt((y[i:i+h]**2).mean()) if len(y[i:i+h]) else 0 for i in range(0,len(y),h)]); e=np.convolve(np.pad(e,1,'edge'),[.25,.5,.25],'valid'); e=np.clip((e/np.percentile(e,92)-.10)*1.15,0,1)**.75
+    V.append(dict(file=f'voix/choix2/{f}.wav',**{'from':max(0,a),'to':b,'at':at},who=w,len=round(L,3),env=[round(float(q),2) for q in e],**p)); q=at
     for i,c in enumerate(caps): z=at+L*c[2] if len(c)>2 else at+L+.18; T.append([round(q,3),round(z,3),c[0],c[1]]); q=z
-say('a0',0,2.98,.02,('À VALCENDRE,','H',.31),('tout le monde naît','h',.72),('avec un pouvoir.','h'),gain=1.45)
-say('a0',3.52,5.62,4.10,('Les plus forts','n',.50),('deviennent CHASSEURS.','c'),gain=1.6)
-say('a1_4',5.54,6.14,6.42,('Des héros.','n'),gain=1.35); say('a1_4',7.0,7.86,7.30,('Presque des DIEUX.','c'),gain=1.4)
-say('a1_4',8.82,9.72,9.80,('Et les faibles ?','n')); say('a1_4',10.46,11.12,11.15,('Les faibles…','d')); say('a1_4',11.7,12.7,12.25,('on les oublie.','d'))
-say('a2_2',0,1.40,13.50,("Moi, c'est ELIAS.",'v')); say('a2_2',2.12,3.48,15.15,('Et mon pouvoir à moi…','n')); say('a2_2',4.14,4.96,16.75,('il est NUL.','c'))
-say('a2_2',5.60,6.46,17.95,('Je guéris.','v')); say('a2_2',7.08,7.70,19.25,("C'est tout.",'n')); say('a2_2',8.36,9.28,20.50,('Mais la douleur…','d')); say('a2_2',9.90,11.5,22.30,('elle, je la sens','n',.55),('EN ENTIER.','c'))
-say('d1_1',.56,2.66,24.55,('Alors, le cafard ?','p')); say('d1_1',3.62,4.54,26.90,('On recommence ?','p'))
+# voix v2 : jeu plein, emotion franche (voix/gen3.py + voix/clone.py)
+say('a1_1',.05,3.0,.02,('À VALCENDRE,','H',.31),('tout le monde naît','h',.68),('avec un pouvoir.','h'))
+say('a1_1',3.76,5.39,4.10,('Les plus forts','n',.42),('deviennent CHASSEURS.','c'),gain=1.75)
+say('a1_1',6.33,7.17,6.38,('Des héros.','n')); say('a1_1',8.24,9.28,7.32,('Presque des DIEUX.','c'))
+say('a1_1',10.03,10.79,9.80,('Et les faibles ?','n')); say('a1_1',11.69,12.32,11.10,('Les faibles…','d')); say('a1_1',13.0,13.71,12.20,('on les oublie.','d'))
+say('a2_c1',.08,1.48,13.50,("Moi, c'est ELIAS.",'v')); say('a2_c1',1.80,3.02,15.15,('Et mon pouvoir à moi…','n')); say('a2_c1',3.62,4.42,16.75,('il est NUL !','c'))
+say('a2_c1',5.0,5.72,17.95,('Je guéris.','v')); say('a2_c1',6.45,6.96,19.20,("C'est tout.",'n')); say('a2_c1',7.88,8.70,20.50,('Mais la douleur…','d')); say('a2_c1',9.25,11.52,22.05,('elle, je la sens','n',.62),('EN ENTIER !','c'))
+say('d1_1',.05,1.51,24.58,('Alors, le cafard ?','p'),speed=.88); say('d1_1',2.0,2.80,26.90,('On recommence ?','p'),speed=.92)
 say('m1_2',.08,1.86,28.10,('VAS-Y !','c',.45),('LÂCHE-TOI !','c')); say('m1_2',2.12,3.06,29.88,('De toute façon,','e')); say('m1_2',3.30,4.44,30.85,('demain','e',.32),('il a PLUS RIEN !','c')); say('m1_2',4.64,5.62,32.05,('HA HA HA !','c',.66))
-say('a3_2',0,1.02,33.35,('Ils sont CINQ.','c')); say('a3_2',1.62,3.0,34.52,('Et ils ont compris un truc.','n'))
-say('a3_3',3.50,4.46,37.25,('Sur moi…','d')); say('a3_3',5.26,6.76,38.40,('ça laisse pas','n',.52),('de CICATRICE.','v')); say('a3_2',7.42,8.60,40.10,("Alors ils s'arrêtent",'n',.62),('JAMAIS.','c'))
-say('l1_1',0,.94,42.95,('Elias ?','e')); say('l1_1',2.26,3.96,44.50,("T'es rentré tard,",'e',.55),('mon cœur.','e')); say('l1_1',4.70,5.20,46.75,('Attends.','e')); say('l1_1',5.78,6.96,47.55,("C'est quoi, ce SANG ?",'e'))
-say('e1_2',0,1.0,48.95,("C'est rien, maman.",'e')); say('e1_2',1.58,2.36,50.02,('Je suis tombé.','e'))
-say('e2_2',0,.62,51.20,('Un jour,','e')); say('e2_2',.66,1.92,51.95,('je serai CHASSEUR.','v')); say('e2_2',2.64,3.24,53.38,('Et toi…','e')); say('e2_2',3.72,5.92,54.05,("t'auras plus jamais",'e',.52),('besoin de travailler.','e')); say('e2_2',6.56,7.38,56.48,('Je te le promets.','v'))
-say('l2_1',.06,2.10,57.85,('Reste en vie,','e',.52),('Elias.','e')); say('l2_1',2.42,4.46,60.02,("C'est tout ce que",'e',.52),('je te demande.','e'))
-say('d2_2',0,1.62,66.10,('Tu guéris de tout,','p',.60),("c'est ça ?",'p')); say('d2_2',2.16,4.06,67.95,('On va voir','p',.40),('si tu guéris…','p')); say('d2_2',4.82,5.56,70.12,('DE ÇA.','p'),gain=1.3,room='hall')
-say('e3_2',0,.34,71.70,('Non…','e')); say('e3_2',.90,1.40,72.25,('pas elle.','e')); say('e3_2',1.88,2.56,73.05,('PAS ELLE !','c')); say('e3_2',2.74,3.34,74.0,('Maman !','c')); say('e3_2',3.36,4.20,74.66,('MAMAN !!','c'),gain=1.25,room='hall')
-say('l3_1',.04,.88,75.92,('Elias…','e')); say('l3_1',1.82,3.18,76.95,('Ferme les yeux,','e',.58),('mon cœur.','e'))
-say('d3_2',0,.44,95.25,("C'est…",'e')); say('d3_2',.98,2.10,95.95,("C'est quoi, ce truc ?!",'c'))
-A4=json.load(open(D+'/voix/a4.json')) if os.path.exists(D+'/voix/a4.json') else [[1.0,2.1],[2.75,4.5],[5.38,6.3],[6.88,8.1]]
-say('a4',*A4[0],101.35,('Les médecins ont dit :','d')); say('a4',*A4[1],102.72,('elle ne se réveillera','n',.55),('peut-être JAMAIS.','c')); say('a4',*A4[2],104.95,('La police a dit :','D')); say('a4',*A4[3],106.02,("c'était un ACCIDENT.",'H'))
-say('a5_3',0,.48,107.50,('Et moi…','d')); say('a5_3',1.50,2.28,108.20,("j'ai rien dit.",'n')); say('a5_3',3.12,4.20,109.70,("J'ai juste COMPTÉ.",'c'))
-for (a,b),z,n in zip(((0,.44),(1.42,1.98),(2.72,3.42),(4.16,4.82),(5.46,6.22)),(111.0,112.05,113.1,114.15,115.25),('UN.','DEUX.','TROIS.','QUATRE.','CINQ.')): say('e4_2',a,b,z+.10,(n,'c'),room='hall',gain=1.2)
+say('a3_c3',.54,1.39,33.35,('Ils sont CINQ.','c')); say('a3_c3',2.09,3.37,34.48,('Et ils ont compris un truc.','n'))
+say('a3_c3',3.65,4.24,37.25,('Sur moi…','d')); say('a3_c3',4.74,6.07,38.30,('ça laisse pas','n',.50),('de CICATRICE.','v')); say('a3_c3',6.62,7.80,40.05,("Alors ils s'arrêtent",'n',.62),('JAMAIS !','c'))
+say('l1_1',.05,.73,42.95,('Elias ?','e'),speed=.9); say('l1_1',1.47,2.82,44.50,("T'es rentré tard,",'e',.62),('mon cœur !','e'),speed=.9); say('l1_1',3.73,4.05,46.75,('Attends…','e')); say('l1_1',4.57,5.55,47.55,("C'est quoi, ce SANG ?",'e'),speed=.92)
+say('e1_c2',.38,1.15,48.95,("C'est rien, maman.",'e'),speed=.9); say('e1_c2',1.64,2.43,50.02,('Je suis tombé.','e'))
+say('e2_c3',.63,1.15,51.20,('Un jour,','e')); say('e2_c3',1.43,2.37,51.95,('je serai CHASSEUR.','v'),speed=.88); say('e2_c3',2.69,3.21,53.38,('Et toi…','e')); say('e2_c3',3.79,5.41,54.05,("t'auras plus jamais",'e',.50),('besoin de travailler.','e'),speed=.86); say('e2_c3',6.38,7.16,56.48,('Je te le promets.','v'))
+say('l2_c4',.29,1.54,57.95,('Reste en vie,','e',.58),('Elias.','e'),speed=.86); say('l2_c4',1.88,3.39,60.02,("C'est tout ce que",'e',.52),('je te demande.','e'),speed=.86)
+say('d2_c3',.52,2.16,66.10,('Tu guéris de tout,','p',.60),("c'est ça ?",'p')); say('d2_c3',2.82,4.26,67.95,('On va voir','p',.40),('si tu guéris…','p'),speed=.86); say('d2_c3',4.65,5.18,70.12,('DE ÇA !','p'),gain=1.6,room='hall')
+say('e3_k3',.13,.51,71.70,('Non…','e')); say('e3_k3',.80,1.35,72.25,('pas elle.','e')); say('e3_k3',1.65,2.20,73.05,('PAS ELLE !','c')); say('e3_k3',2.43,2.94,74.0,('Maman !','c')); say('e3_k3',3.16,3.82,74.66,('MAMAN !!','c'),gain=1.6,room='hall',speed=.86)
+say('l3_c3',.93,1.54,75.92,('Elias…','e')); say('l3_c3',2.02,3.76,76.92,('Ferme les yeux,','e',.58),('mon cœur.','e'))
+say('d3_c4',.29,.67,95.25,("C'est…",'e')); say('d3_c4',1.05,2.04,95.95,("C'est QUOI, ce truc ?!",'c'),speed=.9)
+say('a4_c2',.37,1.34,101.35,('Les médecins ont dit :','d')); say('a4_c2',1.73,3.46,102.68,('elle ne se réveillera','n',.53),('peut-être JAMAIS.','c')); say('a4_c2',4.13,4.97,104.90,('La police a dit :','D')); say('a4_c2',5.24,6.31,106.0,("c'était un ACCIDENT !",'H'))
+say('a5_c2',.46,.94,107.50,('Et moi ?','d')); say('a5_c2',1.68,2.42,108.35,("J'ai rien dit.",'n')); say('a5_c2',3.11,4.09,109.70,("J'ai juste COMPTÉ.",'c'))
+for (a,b),z,n in zip(((.56,.84),(1.20,1.59),(1.99,2.37),(2.67,3.02),(3.24,3.65)),(111.0,112.05,113.1,114.15,115.25),('UN.','DEUX.','TROIS.','QUATRE.','CINQ !')): say('e4_g1',a,b,z+.10,(n,'c'),room='hall',gain=1.5)
 T.sort()
 for a,b in zip(T,T[1:]): a[1]=min(a[1],b[0])
 CUTS=(9.55,13.35,17.7,20.45,24.35,28,32.7,35.95,37,41.45,44.35,47.65,50.75,53.3,55.1,57.35,60.8,62.15,66,68.05,70.45,72.8,75.55,78.83,95.05,97.55,101.25,104,107.25,111,112.05,113.1,114.15,115.25,116.55)
